@@ -19,4 +19,6 @@ export const demoRegistry: Record<DemoId, LazyExoticComponent<ComponentType<Demo
   pont0s: lazy(() => import("./PontosDemo")),
   kyb0s: lazy(() => import("./KybosDemo")),
   grafik0s: lazy(() => import("./GrafikosDemo")),
+  synerg0s: lazy(() => import("./SynergosDemo")),
+  sqlguard: lazy(() => import("./SqlGuardDemo")),
 };

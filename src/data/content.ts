@@ -6,7 +6,7 @@
  */
 
 /** Identificadores de las demos interactivas (animadas en navegador). */
-export type DemoId = "flk0s" | "kairos" | "flakos" | "reservas" | "krit0s" | "synk0s" | "pont0s" | "kyb0s" | "grafik0s";
+export type DemoId = "flk0s" | "kairos" | "flakos" | "reservas" | "krit0s" | "synk0s" | "pont0s" | "kyb0s" | "grafik0s" | "synerg0s" | "sqlguard";
 
 export interface Project {
   /** Etiqueta pequeña sobre el título (p. ej. "App web", "Ciberseguridad") */
@@ -106,7 +106,7 @@ export const site = {
       { cmd: true, text: "cat stack.txt" },
       { cmd: false, text: "next · react · python · fastapi · postgres · supabase · rust" },
       { cmd: true, text: "ls ~/proyectos" },
-      { cmd: false, text: "kair0s/  kyb0s/  krit0s/  synk0s/  pont0s/  grafik0s/  phar0s/  ment0r/  flak0s/" },
+      { cmd: false, text: "kair0s/  krit0s/  synk0s/  pont0s/  synerg0s/  mcp-sql-guard/  kyb0s/  grafik0s/  phar0s/  ment0r/  flak0s/" },
       { cmd: true, text: "status --formacion" },
       { cmd: false, text: "máster en ciberseguridad [█████░░ en curso]" },
     ],
@@ -195,6 +195,33 @@ export const site = {
       cmd: "pont0s",
       repo: "https://github.com/NotSaam/PONT0S",
       link: "https://pont0s.vercel.app",
+    },
+    {
+      kind: "App web · Agentes de IA",
+      title: "SYNERG0S",
+      problem:
+        "Pedirle código a una IA y cruzar los dedos → tres agentes que se reparten la petición y no paran hasta que las pruebas pasan.",
+      description:
+        "El Orquestador divide la petición en tareas con criterios de aceptación, Develop escribe los archivos de la web y Testing ejecuta las pruebas y devuelve cada fallo con su detalle. Testing no opina: sus tests son datos que corre un banco de pruebas determinista con un parser de HTML real, más una suite base y la regresión de lo ya aprobado. El equipo es una máquina de estados en Postgres con cerrojo atómico y turnos idempotentes: cierras la pestaña y la ejecución sigue donde estaba.",
+      tags: ["Next.js 16", "TypeScript", "AI SDK", "Supabase · Postgres", "Drizzle", "Zod", "Tailwind 4"],
+      demo: "synerg0s",
+      status: { label: "en línea", tone: "live" },
+      cmd: "synerg0s",
+      repo: "https://github.com/NotSaam/SYNERG0S",
+      link: "https://synerg0s.vercel.app",
+    },
+    {
+      kind: "Open source · Servidor MCP",
+      title: "mcp-sql-guard",
+      problem:
+        "Darle a un agente de IA la base de datos entera → solo lectura, y cada token ve solo sus tablas, sus filas y sus columnas.",
+      description:
+        "Servidor MCP que da a un agente acceso de solo lectura a una base SQL con control por llamante. La base real se adjunta en solo lectura bajo un esquema de nombre aleatorio, cada rol lee vistas con su filtro de filas y sin las columnas ocultas, y un authorizer de SQLite revisa cada operación del plan. Una sentencia por llamada, límites de filas y de tiempo, tokens guardados como hash SHA-256 y una línea de auditoría por llamada. 34 tests de intentos de saltarse el filtro.",
+      tags: ["Python 3.12", "MCP", "SQLite", "uv", "pytest"],
+      demo: "sqlguard",
+      status: { label: "v0.1", tone: "mvp" },
+      cmd: "sqlguard",
+      repo: "https://github.com/NotSaam/mcp-sql-guard",
     },
     {
       kind: "Casino social · Provably fair",
