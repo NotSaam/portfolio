@@ -1,0 +1,11 @@
+Hola, equipo de imaxin|software:
+
+Os envío una candidatura espontánea. Me interesa vuestra línea de tecnología centrada en el lenguaje y la comunicación, y que ahora busquéis aplicar herramientas de inteligencia artificial al desarrollo: es justo el terreno en el que estoy trabajando.
+
+Soy desarrollador full stack. En PHAR0S construí un monorepo con Next.js y FastAPI que incluye RAG, y con mcp-sql-guard desarrollé un servidor MCP para agentes de IA. Trabajo a diario con Claude Code, agentes y APIs de LLMs. En KRIT0S usé Laravel 12, Vue 3 y PostgreSQL, con tests y CI. En Servicio Móvil (Negreira) desarrollé aplicaciones web con PHP y JavaScript de 2022 a 2024.
+
+Con honestidad: no he trabajado con Drupal, aunque sí con PHP y Laravel, y podría aprenderlo rápido. Vivo en Baio (Costa da Morte), puedo trabajar en remoto o ir a Santiago, y tengo disponibilidad inmediata. Adjunto mi CV.
+
+Samuel Fuentes
+samufuentesp@gmail.com · +34 673 979 119
+https://flako-dev.vercel.app · https://github.com/NotSaam · https://www.linkedin.com/in/notsaam

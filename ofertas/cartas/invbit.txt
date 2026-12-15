@@ -1,0 +1,11 @@
+Hola, equipo de Invbit:
+
+Os envío una candidatura espontánea. Sois una agencia de Santiago que va más allá del diseño web: desarrollo a medida, hosting y automatización de procesos con IA. Esa mezcla de web y software para pymes gallegas es exactamente donde me veo aportando.
+
+Soy desarrollador full stack. En Servicio Móvil (Negreira) desarrollé aplicaciones web con PHP y JavaScript de 2022 a 2024. Hoy mantengo KAIR0S, un SaaS en producción con Next.js, React, FastAPI y PostgreSQL, y en KRIT0S usé Laravel 12, Vue 3, PostgreSQL, Redis y Docker. Para la parte de automatización e IA he construido PHAR0S (RAG con FastAPI) y mcp-sql-guard, un servidor MCP para agentes.
+
+Vivo en Baio (Costa da Morte), puedo ir a vuestra oficina de Santiago o trabajar en remoto, y tengo disponibilidad inmediata. Adjunto mi CV.
+
+Samuel Fuentes
+samufuentesp@gmail.com · +34 673 979 119
+https://flako-dev.vercel.app · https://github.com/NotSaam · https://www.linkedin.com/in/notsaam

@@ -1,0 +1,11 @@
+Hola, equipo de Raiola Networks:
+
+Os envío una candidatura espontánea para el área de programación o desarrollo web. Me gusta que seáis un proveedor de hosting gallego que ha crecido con infraestructura propia y que comparte tanto conocimiento (cursos de WordPress, blog, ayuda). Soy de Baio, en la Costa da Morte, y me encantaría aportar desde Galicia.
+
+Soy desarrollador full stack. Trabajé en Servicio Móvil (Negreira) desarrollando aplicaciones web con PHP y JavaScript, y hoy mantengo KAIR0S, un SaaS en producción con Next.js, FastAPI y PostgreSQL. En KRIT0S, una aplicación de informes de pentest, usé Laravel 12, Vue 3, PostgreSQL, Redis y Docker, con tests y CI. Me siento cómodo en Linux y con la parte de servidor, y estoy cursando un máster en Ciberseguridad e IA, algo útil en una empresa donde la seguridad de los clientes es clave.
+
+Podría encajar en herramientas internas, área de clientes, automatizaciones o integraciones. Busco trabajar en remoto; tengo disponibilidad inmediata.
+
+Samuel Fuentes
+samufuentesp@gmail.com · +34 673 979 119
+https://flako-dev.vercel.app · https://github.com/NotSaam · https://www.linkedin.com/in/notsaam

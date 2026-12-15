@@ -1,0 +1,162 @@
+[
+ {
+  "k": "cdmon",
+  "empresa": "cdmon",
+  "puesto": "Candidatura espontánea – Desarrollador backend PHP/Laravel",
+  "to": "rrhh@cdmon.com",
+  "url": "https://www.cdmon.com/es/nosotros/trabaja-con-nosotros",
+  "mod": "Remoto (equipo repartido por la península)",
+  "riesgo": "Medio: sin vacante junior abierta; no ha usado Kubernetes",
+  "cuerpo": "Hola, equipo de cdmon:\n\nOs escribo con una candidatura espontánea como desarrollador backend/full stack. Sé que ahora mismo no tenéis abierta una vacante de desarrollador junior o intermedio, pero vuestro stack de PHP y Laravel con APIs internas es justo donde más cómodo trabajo. En KRIT0S construí una aplicación de informes de pentest con Laravel 12, Vue 3, PostgreSQL y Redis, con 60 tests en Pest, CI y Docker; y de 2022 a 2024 desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil. Además mantengo en producción KAIR0S (kair0s.es), un SaaS con FastAPI y PostgreSQL.\n\nMe atrae que llevéis más de veinte años en dominios y hosting y que el equipo esté repartido por toda la península, cada uno conectado desde donde elige.\n\nCon honestidad: no he trabajado con Kubernetes; sí con Docker y Linux. Vivo en Galicia y tengo disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "factorlibre",
+  "empresa": "FactorLibre",
+  "puesto": "Candidatura espontánea – Desarrollador Python",
+  "to": "equipo@factorlibre.com",
+  "url": "https://factorlibre.com/trabaja-con-nosotros/",
+  "mod": "Teletrabajo",
+  "riesgo": "Medio: no ha usado Odoo",
+  "cuerpo": "Hola, equipo de FactorLibre:\n\nDecís en vuestra web que respondéis a todas las candidaturas, sea cual sea la experiencia o la formación, así que me animo a escribiros como desarrollador Python. Mi base es Python y JavaScript, las dos patas de vuestro stack: KAIR0S es un SaaS multi-club de fútbol que tengo en producción (kair0s.es) con FastAPI, PostgreSQL con RLS y Next.js, y en mcp-sql-guard desarrollé un servidor MCP en Python para que agentes de IA consulten bases de datos de forma segura.\n\nMe interesa Gextia: un ERP propio sobre Odoo reutilizado en más de cien clientes y con releases cada quince días exige el tipo de disciplina de tests y CI que procuro aplicar en mis proyectos.\n\nCon honestidad: no he trabajado con Odoo ni he contribuido aún a la OCA; me gustaría aprenderlo con vosotros. Trabajo en remoto desde Galicia, con disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "sixtema",
+  "empresa": "Sixtema",
+  "puesto": "Candidatura espontánea – Desarrollador full stack",
+  "to": "rrhh@sixtema.es",
+  "url": "https://sixtema.es/talento",
+  "mod": "Santiago (Fontiñas) o remoto",
+  "riesgo": "Medio: sin vacante concreta; no GIS",
+  "cuerpo": "Hola, equipo de Sixtema:\n\nOs envío mi candidatura espontánea como desarrollador full stack, tal como invitáis a hacer en vuestra página de talento. Desarrollo web y software a medida es lo que hago: KAIR0S es un SaaS multi-club de fútbol en producción (kair0s.es) con Next.js, TypeScript, FastAPI y PostgreSQL, instalable como PWA; y KRIT0S, una aplicación con Laravel 12 y Vue 3 con tests y CI. De 2022 a 2024 desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil (Negreira).\n\nConozco vuestro trabajo por la web y la app de MeteoGalicia, y me llama la atención que fueseis la primera empresa gallega en diseñar una app para la Xunta.\n\nCon honestidad: no tengo experiencia en GIS ni en realidad aumentada. Tengo piso en Santiago, así que puedo trabajar en Fontiñas o en remoto, y disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "macrotest",
+  "empresa": "Macrotest",
+  "puesto": "Programador PHP / Programador React",
+  "to": "info@macrotest.es",
+  "url": "https://macrotest.es/trabaja-con-nosotros",
+  "mod": "Santiago (Plaza Europa)",
+  "riesgo": "Bajo-medio: la web no indica años ni idioma",
+  "cuerpo": "Hola, equipo de Macrotest:\n\nHe visto en vuestra página «Trabaja con nosotros» que buscáis Programador PHP y Programador React, y me presento a ambos perfiles. En PHP: de 2022 a 2024 desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil, y en KRIT0S construí una aplicación con Laravel 12, PostgreSQL y Redis, con 60 tests y CI. En React: KAIR0S, un SaaS en producción (kair0s.es) con Next.js 16, React 19 y TypeScript, y mi portfolio con React, Vite y Vitest.\n\nMe interesa que combinéis software a medida con I+D y que trabajéis con el Esquema Nacional de Seguridad; estoy cursando un máster en Ciberseguridad e IA y la seguridad de aplicaciones me importa.\n\nCon honestidad: no he usado Drupal, Java ni Angular, así que no encajo en esas otras vacantes. Tengo piso en Santiago, cerca de vuestra oficina de Plaza Europa, y disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "lindae",
+  "empresa": "Lindæ S. Coop. Galega",
+  "puesto": "Candidatura espontánea – Desarrollador full stack",
+  "to": "info@lindae.eu",
+  "url": "https://lindae.eu",
+  "mod": "Milladoiro (Ames)",
+  "riesgo": "Medio: sin vacante; no Angular/Svelte/Spring",
+  "cuerpo": "Hola, equipo de Lindæ:\n\nLeí en vuestra web que estáis creciendo y buscáis ampliar vuestra red de colaboradores, y os escribo por si encaja un desarrollador full stack. De las tecnologías que publicáis trabajo con Node.js, Python, PostgreSQL y React: KAIR0S es un SaaS multi-club de fútbol en producción (kair0s.es) con Next.js, FastAPI y PostgreSQL con RLS, pensado para clubes modestos, un tipo de entidad muy cercano a la economía social para la que trabajáis.\n\nMe atrae el modelo cooperativo, en el que quien trabaja es copropietario, y vuestra apuesta por el software libre.\n\nCon honestidad: no he usado Angular, Svelte ni Spring Boot. Tengo piso en Santiago, a un paso de Milladoiro, y disponibilidad inmediata, ya sea como empleado o colaborando en proyectos. Adjunto mi CV."
+ },
+ {
+  "k": "linknovate",
+  "empresa": "Linknovate",
+  "puesto": "Candidatura espontánea – Desarrollador backend Python / IA",
+  "to": "info@linknovate.com",
+  "url": "https://www.linknovate.com/about/",
+  "mod": "Santiago (Roxos)",
+  "riesgo": "Medio: sin vacante; inglés B1",
+  "cuerpo": "Hola, equipo de Linknovate:\n\nOs escribo con una candidatura espontánea como desarrollador backend/full stack en Python. Una plataforma que indexa más de 150 millones de registros de innovación necesita buen backend, buenas consultas y, cada vez más, IA aplicada a la búsqueda, y ahí es donde quiero aportar: en PHAR0S construí un monorepo con Next.js y FastAPI que incorpora RAG, con SSO/MFA/RBAC y observabilidad; en mcp-sql-guard, un servidor MCP para agentes; y KAIR0S es un SaaS en producción (kair0s.es) con FastAPI y PostgreSQL.\n\nMe parece admirable que una empresa nacida en Santiago pasara por StartX en Stanford y hoy trabaje con clientes como Repsol o Acciona.\n\nCon honestidad: mi experiencia en Python es con FastAPI y Flask, no con Django, y mi inglés es B1. Tengo piso en Santiago y disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "councilbox",
+  "empresa": "Councilbox",
+  "puesto": "Candidatura espontánea – Desarrollador full stack",
+  "to": "info@councilbox.com",
+  "url": "https://www.councilbox.com/contacto/",
+  "mod": "Teo (oficina de Santiago)",
+  "riesgo": "Medio: sin vacante ni página de empleo; no blockchain",
+  "cuerpo": "Hola, equipo de Councilbox:\n\nOs envío una candidatura espontánea como desarrollador full stack, por si en algún momento ampliáis el equipo técnico. Un producto que da validez jurídica a juntas y votaciones telemáticas tiene en la seguridad su razón de ser, y es un terreno que me interesa de verdad: estoy cursando un máster en Ciberseguridad e IA, en KRIT0S desarrollé una aplicación de informes de pentest (Laravel, Vue 3, PostgreSQL) y en PHAR0S implementé SSO, MFA y control de acceso por roles. Además mantengo KAIR0S, un SaaS multi-club en producción (kair0s.es) con PostgreSQL y seguridad a nivel de fila.\n\nVi que el Deportivo utiliza Councilbox para las juntas telemáticas de sus más de 23.000 socios, y que contáis con ISO 27001 y ENS de nivel alto.\n\nCon honestidad: no he trabajado con blockchain. Tengo piso en Santiago, cerca de vuestra oficina de Teo, y disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "evelb",
+  "empresa": "evelb",
+  "puesto": "Candidatura espontánea – Desarrollador full stack",
+  "to": "hr@evelb.es",
+  "url": "https://evelb.es/es",
+  "mod": "Milladoiro (Ames)",
+  "riesgo": "Medio: sin vacante; stack no publicado",
+  "cuerpo": "Hola, equipo de evelb:\n\nOs escribo con una candidatura espontánea como desarrollador full stack. Me he fijado en vuestros productos propios, sobre todo en REDET, la plataforma de reservas de instalaciones deportivas, porque se parece mucho a lo que hago: KAIR0S es un SaaS multi-club de fútbol que tengo en producción (kair0s.es), con Next.js, FastAPI y PostgreSQL, y MENT0R es una aplicación de reservas. Conozco de primera mano los problemas de este tipo de software: calendarios, permisos por rol y usuarios poco técnicos.\n\nTambién puedo ayudar en soporte: tengo el ciclo medio de Sistemas Microinformáticos y Redes y fui técnico informático en el Concello de Ponteceso.\n\nCon honestidad: no conozco vuestro stack interno y no he trabajado con Drupal. Tengo piso en Santiago, a pocos minutos de Milladoiro, y disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "bahia",
+  "empresa": "Bahía Software",
+  "puesto": "Candidatura espontánea – Desarrollador full stack junior",
+  "to": "rrhh@bahiasoftware.es",
+  "url": "https://enjoybahia.es/",
+  "mod": "Milladoiro (Ames)",
+  "riesgo": "Medio-alto: stack no publicado, históricamente Java",
+  "cuerpo": "Hola, equipo de Bahía Software:\n\nVi en vuestro portal de empleo que estáis captando talento de forma continua y os envío mi candidatura como desarrollador full stack junior. Vengo del desarrollo web: de 2022 a 2024 programé aplicaciones con PHP y JavaScript en Servicio Móvil, y por mi cuenta he puesto en producción KAIR0S (kair0s.es), un SaaS con Next.js, FastAPI y PostgreSQL, además de KRIT0S, con tests automatizados, CI y Docker.\n\nMe interesa especialmente vuestra línea de salud: productos como ONCOTEAM o CIRUS, para el bloque quirúrgico, son software donde la calidad y la trazabilidad importan, y estoy cursando un máster en Ciberseguridad e IA que encaja con ese nivel de exigencia.\n\nCon honestidad: no tengo experiencia profesional con Java ni .NET; mi base es Python, PHP, JavaScript y TypeScript. Tengo piso en Santiago, a pocos minutos de Milladoiro, y disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "xercode",
+  "empresa": "Xercode",
+  "puesto": "Candidatura espontánea – Desarrollador web PHP",
+  "to": "info@xercode.com",
+  "url": "https://xercode.com/contacto/",
+  "mod": "Milladoiro (Ames)",
+  "riesgo": "Medio: sin vacante; no Koha/DSpace/Perl",
+  "cuerpo": "Hola, equipo de Xercode:\n\nOs envío una candidatura espontánea como desarrollador web. Trabajáis sobre plataformas de código abierto como Koha, OJS o DSpace, y mi experiencia profesional es en desarrollo web con PHP: de 2022 a 2024 desarrollé aplicaciones con PHP y JavaScript en Servicio Móvil, y en KRIT0S construí una aplicación con Laravel, PostgreSQL y Redis, con tests y CI. También trabajo con Linux y Docker en mis propios proyectos, como KAIR0S, un SaaS en producción (kair0s.es).\n\nMe pareció un proyecto serio la implantación de Koha en la red de bibliotecas públicas de Castilla-La Mancha, y me gusta que construyáis productos propios como Xebook sobre software libre.\n\nCon honestidad: no he trabajado con Koha, DSpace ni con Perl; tendría que aprenderlos. Tengo piso en Santiago, a pocos minutos de Milladoiro, y disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "kappowsky",
+  "empresa": "Kappowsky",
+  "puesto": "Candidatura espontánea – Desarrollador web / full stack",
+  "to": "info@kappowsky.com",
+  "url": "https://www.kappowsky.com",
+  "mod": "Santiago (Rúa do Vilar)",
+  "riesgo": "Medio: sin vacante; no videojuegos ni móvil nativo",
+  "cuerpo": "Hola, equipo de Kappowsky:\n\nOs escribo con una candidatura espontánea como desarrollador web/full stack. He visto vuestros interactivos para el Museo das Peregrinacións y el Museo de Belas Artes da Coruña, y me gustaría aportar la parte de desarrollo web y backend que hay detrás de proyectos así: KAIR0S es un SaaS en producción (kair0s.es) con Next.js, React, TypeScript y FastAPI, instalable como PWA y con procesado de vídeo con FFmpeg; y mi portfolio está hecho con React y Vite.\n\nMe atrae que mezcléis apps corporativas con piezas para museos: es software que usa gente no técnica y tiene que funcionar a la primera.\n\nCon honestidad: no he desarrollado videojuegos ni apps móviles nativas; mi terreno es la web (frontend y backend). Tengo piso en Santiago, así que la Rúa do Vilar me queda a un paseo, y disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "windsock",
+  "empresa": "Windsock",
+  "puesto": "Candidatura espontánea – Desarrollador web",
+  "to": "info@windsock.es",
+  "url": "https://www.windsock.es",
+  "mod": "Santiago (General Pardiñas)",
+  "riesgo": "Medio: sin vacante; stack no publicado",
+  "cuerpo": "Hola, equipo de Windsock:\n\nOs envío una candidatura espontánea como desarrollador web. Un estudio que une diseño con desarrollo web y herramientas de gestión a medida necesita a alguien que convierta los diseños en producto que funcione, y eso es lo que hago: mi portfolio (flako-dev.vercel.app) está hecho con React y Vite, KAIR0S es un SaaS en producción (kair0s.es) con Next.js y PostgreSQL, y de 2022 a 2024 desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil.\n\nHe visto que lleváis más de quince años y que trabajáis para clientes como FINSA o la Fundación Luis Seoane; me gustaría aportar en la parte de programación de proyectos así.\n\nCon honestidad: soy desarrollador, no diseñador; cuido la interfaz, pero el diseño lo pondríais vosotros. Tengo piso en Santiago, cerca de General Pardiñas, y disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "natica",
+  "empresa": "Nática",
+  "puesto": "Candidatura espontánea – Desarrollador full stack",
+  "to": "info@natica.com",
+  "url": "https://www.natica.com",
+  "mod": "Santiago",
+  "riesgo": "Medio: sin vacante; stack no publicado",
+  "cuerpo": "Hola, equipo de Nática:\n\nOs escribo con una candidatura espontánea como desarrollador full stack. Lleváis más de veinticinco años haciendo sistemas de información a medida para clientes como la USC, la UVigo o AMTEGA, y creo que puedo aportar en ese tipo de software de gestión: KAIR0S es un SaaS multi-club que tengo en producción (kair0s.es), con roles, permisos y PostgreSQL con seguridad a nivel de fila; y en PHAR0S implementé SSO, MFA y RBAC, piezas habituales en aplicaciones para la administración. De 2022 a 2024 desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil, y fui técnico informático en el Concello de Ponteceso.\n\nVuestra gestión académica y de residencias universitarias es justo el tipo de producto estable que me gustaría ayudar a mantener y mejorar.\n\nCon honestidad: no conozco vuestro stack y no he trabajado con Java ni .NET. Tengo piso en Santiago y disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "carroucha",
+  "empresa": "Carroucha Soluciones",
+  "puesto": "Candidatura espontánea – Desarrollador full stack",
+  "to": "info@carroucha.es",
+  "url": "https://www.carroucha.es/contacto",
+  "mod": "Santiago",
+  "riesgo": "Medio: sin vacante; no IoT ni cloud público",
+  "cuerpo": "Hola, equipo de Carroucha:\n\nOs envío una candidatura espontánea como desarrollador full stack. Me gusta vuestro lema, «Tecnología con raíces»: soy de Baio, en la Costa da Morte, y quiero seguir desarrollando software desde Galicia. Hago backend y frontend: KAIR0S es un SaaS en producción (kair0s.es) con Next.js, FastAPI y PostgreSQL; KRIT0S, una aplicación con Laravel, Vue 3 y Redis con tests, CI y Docker; y de 2022 a 2024 desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil.\n\nComo combináis software, cloud y mantenimiento, también puedo echar una mano en sistemas: tengo el ciclo de Sistemas Microinformáticos y Redes y trabajo con Linux y Docker.\n\nCon honestidad: no tengo experiencia en IoT ni con AWS, Azure o GCP. Tengo piso en Santiago y disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "codery",
+  "empresa": "Codery",
+  "puesto": "Candidatura espontánea – Programador PHP",
+  "to": "info@codery.es",
+  "url": "https://www.codery.es/contacta",
+  "mod": "Bertamiráns (Ames) / teletrabajo",
+  "riesgo": "Medio-alto: su núcleo es Drupal, que no ha usado",
+  "cuerpo": "Hola, equipo de Codery:\n\nOs escribo con una candidatura espontánea como programador PHP. Sé que vuestro trabajo gira en torno a Drupal y prefiero decirlo de entrada: no he trabajado con Drupal. Lo que sí tengo es base en lo que lo rodea: de 2022 a 2024 desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil, en KRIT0S usé Laravel 12 con tests, CI y Docker, trabajo con Git y Linux, y tengo el ciclo de Sistemas Microinformáticos y Redes, que encaja con vuestra parte de sistemas sobre Debian.\n\nMe gusta que seáis un equipo pequeño centrado en software libre y que trabajéis para entidades de aquí como el CESGA, la USC o Portos de Galicia.\n\nSi os encaja formar a alguien en Drupal, aprendo rápido y lo demostraría con una prueba. Tengo piso en Santiago, a pocos minutos de Bertamiráns, y disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "siprored",
+  "empresa": "Siprored",
+  "puesto": "Candidatura espontánea – Desarrollador de software",
+  "to": "siprored@siprored.net",
+  "url": "https://siprored.net",
+  "mod": "Santiago (Boisaca)",
+  "riesgo": "Medio: sin vacante; stack no publicado",
+  "cuerpo": "Hola, equipo de Siprored:\n\nOs envío una candidatura espontánea como desarrollador de software. Me interesa que hagáis producto propio desde Santiago: Gesionet Dental y Medical y el ERP Atheros, con más de 300 empresas usuarias desde 1999. Es el tipo de software de gestión que conozco: KAIR0S es un SaaS multi-club que tengo en producción (kair0s.es) con FastAPI y PostgreSQL, con roles, permisos y datos separados por cliente; y de 2022 a 2024 desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil.\n\nTambién puedo ayudar en soporte a clientes e instalaciones: tengo el ciclo de Sistemas Microinformáticos y Redes, fui técnico informático en el Concello de Ponteceso y tengo carné de conducir.\n\nCon honestidad: no conozco vuestro stack ni tengo experiencia en software sanitario. Tengo piso en Santiago, cerca de Boisaca, y disponibilidad inmediata. Adjunto mi CV."
+ }
+]

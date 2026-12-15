@@ -1,0 +1,8 @@
+file 'F:/portfolio/ofertas/impulsax-reto/video/s1_m.mp4'
+file 'F:/portfolio/ofertas/impulsax-reto/video/s2_m.mp4'
+file 'F:/portfolio/ofertas/impulsax-reto/video/s3_m.mp4'
+file 'F:/portfolio/ofertas/impulsax-reto/video/s4_m.mp4'
+file 'F:/portfolio/ofertas/impulsax-reto/video/s5_m.mp4'
+file 'F:/portfolio/ofertas/impulsax-reto/video/s6_m.mp4'
+file 'F:/portfolio/ofertas/impulsax-reto/video/s7_m.mp4'
+file 'F:/portfolio/ofertas/impulsax-reto/video/s8_m.mp4'

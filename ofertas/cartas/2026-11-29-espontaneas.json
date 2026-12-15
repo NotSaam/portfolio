@@ -1,0 +1,202 @@
+[
+ {
+  "k": "clupik",
+  "empresa": "Clupik (LEVERADE)",
+  "puesto": "Candidatura espontánea – Desarrollador full stack",
+  "to": "hola@clupik.com",
+  "url": "https://clupik.com",
+  "mod": "Remoto",
+  "riesgo": "Sin vacante publicada; no consta que contraten en remoto",
+  "cuerpo": "Hola, equipo de Clupik:\n\nOs escribo por si encaja un desarrollador full stack en vuestro equipo. Conozco de cerca el problema que resolvéis: he construido y mantengo KAIR0S (kair0s.es), un SaaS multi-club de fútbol en producción, con Next.js, React, TypeScript, FastAPI y PostgreSQL con seguridad a nivel de fila para separar los datos de cada club. Incluye PWA para móvil y procesado de vídeo con FFmpeg.\n\nVer que más de 3.000 entidades deportivas en más de 25 países gestionan licencias, inscripciones y competiciones con Clupik me dice que tenéis los retos de escala y multi-entidad que más me interesan. Antes desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil durante más de dos años.\n\nCon honestidad: no he trabajado con AWS, GCP ni Azure, y mi inglés es B1. Tengo el CFGS de DAW y curso un máster en Ciberseguridad e IA. Vivo en Galicia y busco trabajo en remoto, con disponibilidad inmediata. Adjunto mi CV.\n\nUn saludo,\nSamuel Fuentes\nsamufuentesp@gmail.com · +34 673 979 119\nPortfolio: https://flako-dev.vercel.app\nGitHub: https://github.com/NotSaam\nLinkedIn: https://www.linkedin.com/in/notsaam"
+ },
+ {
+  "k": "besoccer",
+  "empresa": "BeSoccer",
+  "puesto": "Candidatura espontánea – Desarrollador web / backend",
+  "to": "info@besoccer.com",
+  "url": "https://es.besoccer.com",
+  "mod": "Remoto (Málaga)",
+  "riesgo": "Sin vacante publicada; no consta que contraten en remoto; correo general",
+  "cuerpo": "Hola, equipo de BeSoccer:\n\nOs escribo por si tenéis hueco para un desarrollador web. Trabajo con datos de fútbol a diario: he creado KAIR0S (kair0s.es), un SaaS multi-club en producción con Next.js, React, TypeScript, FastAPI y PostgreSQL, que gestiona plantillas, partidos y vídeo procesado con FFmpeg, y se usa como PWA en el móvil.\n\nBeSoccer me interesa porque servís resultados y estadísticas en directo por web, app y API a muchísima gente, y ese salto de volumen es justo lo que quiero aprender. Además desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil durante más de dos años, y en KRIT0S uso Laravel, Vue 3, Redis y tests con Pest.\n\nCon honestidad: no he trabajado con nubes públicas (AWS, GCP, Azure) ni con sistemas de tanto tráfico. Tengo el CFGS de DAW. Vivo en Galicia y busco trabajo en remoto; disponibilidad inmediata. Si este no es el correo adecuado, os agradezco que lo reenviéis a quien lleve la selección. Adjunto mi CV.\n\nUn saludo,\nSamuel Fuentes\nsamufuentesp@gmail.com · +34 673 979 119\nPortfolio: https://flako-dev.vercel.app\nGitHub: https://github.com/NotSaam\nLinkedIn: https://www.linkedin.com/in/notsaam"
+ },
+ {
+  "k": "fluendo",
+  "empresa": "Fluendo",
+  "puesto": "Candidatura espontánea – Desarrollador web / Python",
+  "to": "contact@fluendo.com",
+  "url": "https://fluendo.com",
+  "mod": "Remoto (Barcelona)",
+  "riesgo": "Medio: sin vacante publicada; su núcleo es middleware multimedia, que no ha usado; inglés B1",
+  "cuerpo": "Hola, equipo de Fluendo:\n\nOs escribo por si encaja un desarrollador junior-intermedio en vuestros equipos de producto o herramientas. Llego al mundo multimedia desde la web: en KAIR0S (kair0s.es), mi SaaS para clubes de fútbol en producción, monté el procesado de vídeo de partidos con FFmpeg detrás de una API en FastAPI, con Next.js, React y PostgreSQL. Por eso me interesa vuestro trabajo en soluciones y middleware multimedia.\n\nMi base es Python (FastAPI, Flask), TypeScript, React, PHP con Laravel, Docker, Linux y CI. También he publicado mcp-sql-guard, un servidor MCP para agentes de IA.\n\nCon honestidad: no he programado middleware multimedia ni en C a nivel profesional, y mi inglés es B1; donde puedo aportar antes es en web, APIs, automatización y pruebas. Tengo el CFGS de DAW y curso un máster en Ciberseguridad e IA. Vivo en Galicia y busco trabajo en remoto, con disponibilidad inmediata. Adjunto mi CV.\n\nUn saludo,\nSamuel Fuentes\nsamufuentesp@gmail.com · +34 673 979 119\nPortfolio: https://flako-dev.vercel.app\nGitHub: https://github.com/NotSaam\nLinkedIn: https://www.linkedin.com/in/notsaam"
+ },
+ {
+  "k": "graphext",
+  "empresa": "Graphext",
+  "puesto": "Candidatura espontánea – Desarrollador full stack (Python / TypeScript)",
+  "to": "info@graphext.com",
+  "url": "https://www.graphext.com",
+  "mod": "Remoto (Madrid)",
+  "riesgo": "Medio: sin vacante publicada; producto de análisis de datos, sin experiencia en ciencia de datos; inglés B1",
+  "cuerpo": "Hola, equipo de Graphext:\n\nOs escribo por si encaja un desarrollador full stack junior-intermedio. Me interesa vuestra plataforma de exploración visual de datos con agentes de IA porque junta las dos cosas en las que más trabajo: interfaces rápidas y LLM aplicados.\n\nEn PHAR0S monté un monorepo Next.js + FastAPI con RAG, SSO, MFA y RBAC, y observabilidad con OpenTelemetry, Prometheus y Grafana. He publicado mcp-sql-guard, un servidor MCP que limita qué consultas puede lanzar un agente contra una base de datos. Y KAIR0S (kair0s.es) es mi SaaS en producción con React, TypeScript, FastAPI y PostgreSQL.\n\nCon honestidad: no vengo de ciencia de datos ni he usado PySpark o nubes públicas; mi fuerte es el producto web y las APIs en Python. Mi inglés es B1. Tengo el CFGS de DAW y curso un máster en Ciberseguridad e IA. Vivo en Galicia y busco trabajo en remoto, con disponibilidad inmediata. Adjunto mi CV.\n\nUn saludo,\nSamuel Fuentes\nsamufuentesp@gmail.com · +34 673 979 119\nPortfolio: https://flako-dev.vercel.app\nGitHub: https://github.com/NotSaam\nLinkedIn: https://www.linkedin.com/in/notsaam"
+ },
+ {
+  "k": "intelygenz",
+  "empresa": "VASS Intelygenz",
+  "puesto": "Candidatura espontánea – Desarrollador de IA / Python",
+  "to": "info@intelygenz.com",
+  "url": "https://intelygenz.com",
+  "mod": "Remoto (Madrid)",
+  "riesgo": "Medio: sin vacante publicada; sin nubes públicas; inglés B1",
+  "cuerpo": "Hola, equipo de Intelygenz:\n\nOs escribo por si encaja un desarrollador junior-intermedio en vuestros proyectos de IA. Me ha llamado la atención vuestro enfoque de soluciones que dan retorno «en semanas, no en años», sobre todo en banca y fintech, donde el control importa tanto como el modelo.\n\nEse es el terreno que más he trabajado: mcp-sql-guard es un servidor MCP que restringe las consultas que un agente puede ejecutar contra una base de datos, y PHAR0S es un monorepo Next.js + FastAPI con RAG, SSO, MFA, RBAC y trazas con OpenTelemetry. En producción mantengo KAIR0S (kair0s.es), con FastAPI y PostgreSQL. Uso a diario Claude Code, agentes y APIs de LLM.\n\nCon honestidad: no he trabajado con AWS, GCP ni Azure, ni con LangChain, y mi inglés es B1. Tengo el CFGS de DAW y curso un máster en Ciberseguridad e IA. Vivo en Galicia y busco trabajo en remoto; disponibilidad inmediata. Adjunto mi CV.\n\nUn saludo,\nSamuel Fuentes\nsamufuentesp@gmail.com · +34 673 979 119\nPortfolio: https://flako-dev.vercel.app\nGitHub: https://github.com/NotSaam\nLinkedIn: https://www.linkedin.com/in/notsaam"
+ },
+ {
+  "k": "proconsi",
+  "empresa": "Proconsi",
+  "puesto": "Candidatura espontánea – Programador / agentes de IA",
+  "to": "rrhh@proconsi.com",
+  "url": "https://www.proconsi.com",
+  "mod": "Remoto (León)",
+  "riesgo": "Sin vacante publicada; no consta que contraten en remoto",
+  "cuerpo": "Hola, equipo de Recursos Humanos de Proconsi:\n\nHe visto en vuestra web la sección «Únete a nuestro equipo» y que estáis apostando por agentes y bots de IA además del software de gestión. Os escribo por si encaja un programador junior-intermedio.\n\nTrabajo justo en ese cruce: he publicado mcp-sql-guard, un servidor MCP para que un agente consulte bases de datos con límites, y PHAR0S, una plataforma con RAG, SSO y control de accesos sobre Next.js y FastAPI. En software de gestión clásico, desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil durante más de dos años, y mantengo en producción KAIR0S (kair0s.es), con PostgreSQL. También fui técnico informático en el Concello de Ponteceso.\n\nCon honestidad: no he trabajado con .NET ni con C#, por si los usáis en parte de vuestros productos. Tengo el CFGS de DAW y el CFGM de Sistemas Microinformáticos y Redes. Vivo en Galicia y busco trabajo en remoto; disponibilidad inmediata. Adjunto mi CV.\n\nUn saludo,\nSamuel Fuentes\nsamufuentesp@gmail.com · +34 673 979 119\nPortfolio: https://flako-dev.vercel.app\nGitHub: https://github.com/NotSaam\nLinkedIn: https://www.linkedin.com/in/notsaam"
+ },
+ {
+  "k": "mobbeel",
+  "empresa": "Mobbeel",
+  "puesto": "Candidatura espontánea – Desarrollador full stack",
+  "to": "talent@mobbeel.com",
+  "url": "https://www.mobbeel.com",
+  "mod": "Remoto (Cáceres)",
+  "riesgo": "Sin vacante publicada; no consta que contraten en remoto; sin experiencia en biometría",
+  "cuerpo": "Hola, equipo de Talento de Mobbeel:\n\nOs escribo por si encaja un desarrollador full stack junior-intermedio. Lleváis desde 2009 haciendo verificación de identidad y autenticación multifactor, y la identidad es la parte del software que más me gusta cuidar.\n\nEn PHAR0S implementé SSO, MFA y RBAC sobre un monorepo Next.js + FastAPI, con trazas en OpenTelemetry. En KRIT0S, una aplicación de informes de pentest, uso Laravel 12, Vue 3, PostgreSQL y Redis, con 60 tests en Pest, CI y Docker. Y mantengo en producción KAIR0S (kair0s.es), un SaaS con PostgreSQL y seguridad a nivel de fila.\n\nCon honestidad: no he trabajado con biometría ni con Java, y tampoco con nubes públicas. Curso un máster en Ciberseguridad e IA y tengo el CFGS de DAW. Vivo en Galicia y busco trabajo en remoto, con disponibilidad inmediata. Adjunto mi CV.\n\nUn saludo,\nSamuel Fuentes\nsamufuentesp@gmail.com · +34 673 979 119\nPortfolio: https://flako-dev.vercel.app\nGitHub: https://github.com/NotSaam\nLinkedIn: https://www.linkedin.com/in/notsaam"
+ },
+ {
+  "k": "ideable",
+  "empresa": "Ideable",
+  "puesto": "Candidatura espontánea – Desarrollador full stack / IA",
+  "to": "info@ideable.net",
+  "url": "https://ideable.net",
+  "mod": "Remoto",
+  "riesgo": "Sin vacante publicada; no consta que contraten en remoto; sin nubes públicas",
+  "cuerpo": "Hola, equipo de Ideable:\n\nOs escribo por si encaja un desarrollador junior-intermedio. Os presentáis como especialistas en IA y aplicaciones en la nube, con proyectos de trasfondo social, y me gustaría aportar en ese tipo de trabajo.\n\nLo que puedo enseñar: KAIR0S (kair0s.es), un SaaS multi-club en producción con Next.js, React, TypeScript, FastAPI y PostgreSQL, que también funciona como PWA en el móvil; PHAR0S, una plataforma con RAG y control de accesos; y mcp-sql-guard, un servidor MCP para agentes. Antes desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil durante más de dos años.\n\nCon honestidad: no he trabajado con AWS, GCP ni Azure, ni con IoT; despliego con Docker, Linux, Supabase y CI. Tengo el CFGS de DAW y curso un máster en Ciberseguridad e IA. Vivo en Galicia y busco trabajo en remoto; disponibilidad inmediata. Adjunto mi CV.\n\nUn saludo,\nSamuel Fuentes\nsamufuentesp@gmail.com · +34 673 979 119\nPortfolio: https://flako-dev.vercel.app\nGitHub: https://github.com/NotSaam\nLinkedIn: https://www.linkedin.com/in/notsaam"
+ },
+ {
+  "k": "baratz",
+  "empresa": "Baratz",
+  "puesto": "Candidatura espontánea – Desarrollador web / soporte de producto",
+  "to": "informa@baratz.es",
+  "url": "https://www.baratz.es",
+  "mod": "Remoto (Madrid)",
+  "riesgo": "Sin vacante publicada; no consta que contraten en remoto; correo general",
+  "cuerpo": "Hola, equipo de Baratz:\n\nOs escribo por si encaja un desarrollador web, o un perfil de soporte técnico de producto, en vuestro equipo. Que más de 3.000 bibliotecas gestionen sus colecciones con vuestras soluciones supone mucho software en uso real, con usuarios a los que atender bien, y es el tipo de producto en el que me gustaría trabajar.\n\nDesarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil durante más de dos años. Como autónomo mantengo KAIR0S (kair0s.es), un SaaS en producción con React, TypeScript, FastAPI y PostgreSQL, y en KRIT0S trabajo con Laravel, Vue 3 y tests automáticos. También fui técnico informático en el Concello de Ponteceso.\n\nCon honestidad: no conozco el sector bibliotecario ni he trabajado con Java. Tengo el CFGS de DAW y el CFGM de Sistemas Microinformáticos y Redes. Vivo en Galicia y busco trabajo en remoto, con disponibilidad inmediata. Si no es el correo adecuado, os agradezco que lo reenviéis. Adjunto mi CV.\n\nUn saludo,\nSamuel Fuentes\nsamufuentesp@gmail.com · +34 673 979 119\nPortfolio: https://flako-dev.vercel.app\nGitHub: https://github.com/NotSaam\nLinkedIn: https://www.linkedin.com/in/notsaam"
+ },
+ {
+  "k": "singularfactory",
+  "empresa": "Singular Factory",
+  "puesto": "Candidatura espontánea – Desarrollador full stack",
+  "to": "info@singularfactory.com",
+  "url": "https://singularfactory.com",
+  "mod": "Remoto",
+  "riesgo": "Sin vacante publicada; no consta que contraten en remoto",
+  "cuerpo": "Hola, equipo de Singular Factory:\n\nOs escribo por si encaja un desarrollador full stack. Me gusta vuestra forma de trabajar: evaluar primero la idea con una prueba de mercado y solo después seguir adelante. Es lo que hice, a mi escala, con KAIR0S (kair0s.es): empecé con un club de fútbol y hoy es un SaaS multi-club en producción, con Next.js, React, TypeScript, FastAPI, PostgreSQL y PWA.\n\nPuedo llevar un producto de punta a punta: en KRIT0S uso Laravel 12, Vue 3, Redis, tests con Pest, CI y Docker; y en MENT0R hice una aplicación de reservas. Antes desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil durante más de dos años.\n\nCon honestidad: no he hecho aplicaciones móviles nativas ni he trabajado con nubes públicas. Tengo el CFGS de DAW. Vivo en Galicia y busco trabajo en remoto, con disponibilidad inmediata. Adjunto mi CV.\n\nUn saludo,\nSamuel Fuentes\nsamufuentesp@gmail.com · +34 673 979 119\nPortfolio: https://flako-dev.vercel.app\nGitHub: https://github.com/NotSaam\nLinkedIn: https://www.linkedin.com/in/notsaam"
+ },
+ {
+  "k": "lemoncode",
+  "empresa": "Lemoncode",
+  "puesto": "Candidatura espontánea – Desarrollador front end (React / TypeScript)",
+  "to": "info@lemoncode.net",
+  "url": "https://lemoncode.net",
+  "mod": "Remoto (Málaga)",
+  "riesgo": "Sin vacante publicada; equipo pequeño centrado en formación y consultoría",
+  "cuerpo": "Hola, equipo de Lemoncode:\n\nOs escribo por si en vuestros proyectos de consultoría encaja un desarrollador front end junior-intermedio. Comparto lo que decís en vuestra web: explicar el porqué de cada patrón y escribir software preparado para producción, no recetas.\n\nMi trabajo con React y TypeScript está a la vista: KAIR0S (kair0s.es) es un SaaS multi-club en producción con Next.js 16 y React 19; mi portfolio está hecho con React, Vite y Vitest; y PHAR0S es un monorepo Next.js + FastAPI. Me interesa también vuestro curso de front end con IA, porque trabajo a diario con Claude Code y agentes.\n\nCon honestidad: no he usado Angular y mi experiencia en equipos grandes es corta; he trabajado sobre todo en proyectos pequeños o propios. Tengo el CFGS de DAW. Vivo en Galicia y busco trabajo en remoto, con disponibilidad inmediata. Adjunto mi CV.\n\nUn saludo,\nSamuel Fuentes\nsamufuentesp@gmail.com · +34 673 979 119\nPortfolio: https://flako-dev.vercel.app\nGitHub: https://github.com/NotSaam\nLinkedIn: https://www.linkedin.com/in/notsaam"
+ },
+ {
+  "k": "codesai",
+  "empresa": "Codesai",
+  "puesto": "Candidatura espontánea – Desarrollador de software",
+  "to": "contact@codesai.com",
+  "url": "https://www.codesai.com",
+  "mod": "Remoto",
+  "riesgo": "Medio: sin vacante publicada; equipo sénior de XP/TDD y él no practica TDD estricto",
+  "cuerpo": "Hola, equipo de Codesai:\n\nOs escribo por si alguna vez incorporáis a alguien junior-intermedio con ganas de aprender vuestra forma de trabajar. He visto en vuestro blog los artículos sobre guardarraíles de arquitectura y sobre usar contraejemplos generados por LLM para probar los tests de arquitectura; es un uso de la IA mucho más serio que el habitual.\n\nYo vengo de construir producto: KAIR0S (kair0s.es) en producción con FastAPI y Next.js; KRIT0S con Laravel 12 y Vue 3, 60 tests en Pest y CI; y mcp-sql-guard, un servidor MCP que pone límites a lo que un agente puede consultar.\n\nCon honestidad: escribo tests, pero no practico TDD de forma disciplinada ni he trabajado en un equipo de XP; es justo lo que querría aprender con vosotros. Tengo el CFGS de DAW. Vivo en Galicia y busco trabajo en remoto; disponibilidad inmediata. Adjunto mi CV.\n\nUn saludo,\nSamuel Fuentes\nsamufuentesp@gmail.com · +34 673 979 119\nPortfolio: https://flako-dev.vercel.app\nGitHub: https://github.com/NotSaam\nLinkedIn: https://www.linkedin.com/in/notsaam"
+ },
+ {
+  "k": "streamloots",
+  "empresa": "Streamloots",
+  "puesto": "Candidatura espontánea – Desarrollador full stack (React / Node)",
+  "to": "hi@streamloots.com",
+  "url": "https://www.streamloots.com",
+  "mod": "Remoto (Valencia)",
+  "riesgo": "Sin vacante publicada; no consta que contraten en remoto; correo general",
+  "cuerpo": "Hola, equipo de Streamloots:\n\nOs escribo por si encaja un desarrollador full stack. Más de 100.000 creadores usan vuestras herramientas para monetizar sus directos, en cualquier plataforma de streaming: un producto del que me gustaría aprender.\n\nTrabajo con vídeo y producto propio: KAIR0S (kair0s.es) es mi SaaS en producción, con Next.js, React, TypeScript, FastAPI y PostgreSQL, y procesa vídeo de partidos con FFmpeg. También uso Node.js, Redis y Docker, y en KRIT0S tengo tests automáticos y CI.\n\nCon honestidad: no he trabajado con AWS ni con MongoDB, y no he integrado todavía las API de Twitch o YouTube. Mi inglés es B1. Tengo el CFGS de DAW. Vivo en Galicia y busco trabajo en remoto, con disponibilidad inmediata. Si no es el correo adecuado, os agradezco que lo reenviéis. Adjunto mi CV.\n\nUn saludo,\nSamuel Fuentes\nsamufuentesp@gmail.com · +34 673 979 119\nPortfolio: https://flako-dev.vercel.app\nGitHub: https://github.com/NotSaam\nLinkedIn: https://www.linkedin.com/in/notsaam"
+ },
+ {
+  "k": "tucuvi",
+  "empresa": "Tucuvi",
+  "puesto": "Candidatura espontánea – Desarrollador backend / IA",
+  "to": "info@tucuvi.com",
+  "url": "https://www.tucuvi.com",
+  "mod": "Remoto (Madrid)",
+  "riesgo": "Medio: sin vacante publicada; sector salud regulado; sin nubes públicas; inglés B1",
+  "cuerpo": "Hola, equipo de Tucuvi:\n\nOs escribo por si encaja un desarrollador junior-intermedio. Me interesa lo que hacéis con LOLA: seguimiento proactivo de pacientes con IA y con gobierno clínico incorporado, es decir, IA con límites claros.\n\nEsa idea es la que más he trabajado. He publicado mcp-sql-guard, un servidor MCP que restringe lo que un agente puede consultar en una base de datos, y PHAR0S, un monorepo Next.js + FastAPI con RAG, SSO, MFA, RBAC y trazas con OpenTelemetry. En producción mantengo KAIR0S (kair0s.es), con FastAPI y PostgreSQL con seguridad a nivel de fila.\n\nCon honestidad: no he trabajado en salud ni con tecnología de voz, tampoco con nubes públicas, y mi inglés es B1. Curso un máster en Ciberseguridad e IA y tengo el CFGS de DAW. Vivo en Galicia y busco trabajo en remoto; disponibilidad inmediata. Adjunto mi CV.\n\nUn saludo,\nSamuel Fuentes\nsamufuentesp@gmail.com · +34 673 979 119\nPortfolio: https://flako-dev.vercel.app\nGitHub: https://github.com/NotSaam\nLinkedIn: https://www.linkedin.com/in/notsaam"
+ },
+ {
+  "k": "a2secure",
+  "empresa": "A2SECURE",
+  "puesto": "Candidatura espontánea – Perfil junior de seguridad de aplicaciones / desarrollo",
+  "to": "info@a2secure.com",
+  "url": "https://www.a2secure.com",
+  "mod": "Remoto (Barcelona)",
+  "riesgo": "Medio: sin vacante publicada; sin experiencia laboral en ciberseguridad",
+  "cuerpo": "Hola, equipo de A2SECURE:\n\nOs escribo por si encaja un perfil junior con base de desarrollo en vuestros equipos técnicos. Vengo del lado de quien construye las aplicaciones y me estoy formando en el de quien las audita: curso un máster en Ciberseguridad e IA.\n\nHe desarrollado KRIT0S, una aplicación para redactar y gestionar informes de pentest, con Laravel 12, Vue 3, PostgreSQL y Redis, 60 tests en Pest, CI y Docker. En PHAR0S implementé SSO, MFA y RBAC, y mcp-sql-guard es un servidor MCP que limita las consultas que un agente de IA puede ejecutar. Puedo aportar en herramientas internas, automatización con Python y revisión de aplicaciones web.\n\nCon honestidad: no tengo experiencia laboral en ciberseguridad ni certificaciones, y no he trabajado con normas como PCI o ISO 27001. Tengo el CFGS de DAW y el CFGM de Sistemas Microinformáticos y Redes. Vivo en Galicia y busco trabajo en remoto; disponibilidad inmediata. Adjunto mi CV.\n\nUn saludo,\nSamuel Fuentes\nsamufuentesp@gmail.com · +34 673 979 119\nPortfolio: https://flako-dev.vercel.app\nGitHub: https://github.com/NotSaam\nLinkedIn: https://www.linkedin.com/in/notsaam"
+ },
+ {
+  "k": "flat101",
+  "empresa": "Flat 101",
+  "puesto": "Candidatura espontánea – Desarrollador web (front end / full stack)",
+  "to": "info@flat101.es",
+  "url": "https://www.flat101.es",
+  "mod": "Remoto",
+  "riesgo": "Sin vacante publicada; no consta que contraten en remoto; sin experiencia en CRO ni analítica",
+  "cuerpo": "Hola, equipo de Flat 101:\n\nOs escribo por si encaja un desarrollador web en vuestro equipo de tecnología. He leído sobre BXOp, vuestro enfoque que une datos, diseño, investigación y tecnología con IA para mejorar la conversión, y me gustaría trabajar en la parte que lo lleva a código.\n\nDesarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil durante más de dos años. Hoy trabajo sobre todo con React, Next.js y TypeScript: KAIR0S (kair0s.es) es mi SaaS en producción y también funciona como PWA en el móvil. Además uso Laravel y Vue 3, y trabajo a diario con Claude Code y APIs de LLM.\n\nCon honestidad: no he hecho CRO ni tests A/B de forma profesional, ni he trabajado con plataformas de comercio electrónico. Tengo el CFGS de DAW. Vivo en Galicia y busco trabajo en remoto, con disponibilidad inmediata. Adjunto mi CV.\n\nUn saludo,\nSamuel Fuentes\nsamufuentesp@gmail.com · +34 673 979 119\nPortfolio: https://flako-dev.vercel.app\nGitHub: https://github.com/NotSaam\nLinkedIn: https://www.linkedin.com/in/notsaam"
+ },
+ {
+  "k": "slashmobility",
+  "empresa": "SlashMobility",
+  "puesto": "Candidatura espontánea – Desarrollador full stack",
+  "to": "info@slashmobility.com",
+  "url": "https://slashmobility.com",
+  "mod": "Remoto (Barcelona)",
+  "riesgo": "Sin vacante publicada; consultora de talento: el destino depende del cliente",
+  "cuerpo": "Hola, equipo de SlashMobility:\n\nOs escribo para que tengáis mi perfil en vuestra comunidad de talento, por si encaja en alguno de vuestros proyectos IT o servicios gestionados.\n\nSoy desarrollador full stack. Trabajo con Python (FastAPI, Flask), PHP (Laravel), JavaScript y TypeScript, React, Next.js, Vue 3, PostgreSQL, MySQL, Redis, Docker, Linux y CI. Desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil durante más de dos años y, como autónomo, mantengo en producción KAIR0S (kair0s.es), un SaaS multi-club de fútbol. En mi portfolio hay más proyectos: KRIT0S (Laravel y Vue 3, con tests y CI) y PHAR0S (Next.js y FastAPI, con RAG y SSO).\n\nCon honestidad: no he trabajado con Java, .NET ni Angular, ni con nubes públicas, y mi inglés es B1. Tengo el CFGS de DAW. Vivo en Galicia y busco trabajo 100% en remoto; también me vale un puesto de soporte técnico. Disponibilidad inmediata. Adjunto mi CV.\n\nUn saludo,\nSamuel Fuentes\nsamufuentesp@gmail.com · +34 673 979 119\nPortfolio: https://flako-dev.vercel.app\nGitHub: https://github.com/NotSaam\nLinkedIn: https://www.linkedin.com/in/notsaam"
+ },
+ {
+  "k": "binaria",
+  "empresa": "Binaria Ingeniería Digital",
+  "puesto": "Candidatura espontánea – Programador / técnico informático",
+  "to": "info@binaria.es",
+  "url": "https://binaria.es",
+  "mod": "Remoto",
+  "riesgo": "Sin vacante publicada; no consta que contraten en remoto",
+  "cuerpo": "Hola, equipo de Binaria:\n\nHe visto que vuestra web tiene un apartado de empleo y os escribo por si encaja un programador junior-intermedio. Lleváis desde 2003 haciendo consultoría y desarrollo para la gestión, integración y optimización de procesos, y el software de gestión es donde empecé a trabajar.\n\nEn Servicio Móvil desarrollé aplicaciones web con PHP y JavaScript durante más de dos años. Como autónomo mantengo KAIR0S (kair0s.es), un SaaS en producción con FastAPI, PostgreSQL y React, y automatizo tareas con Python. También fui técnico informático en el Concello de Ponteceso, así que puedo cubrir soporte y sistemas además de desarrollo.\n\nCon honestidad: no he trabajado en proyectos de Industria 4.0 ni con .NET o Java. Tengo el CFGS de DAW y el CFGM de Sistemas Microinformáticos y Redes. Vivo en Galicia y busco trabajo en remoto, con disponibilidad inmediata. Adjunto mi CV.\n\nUn saludo,\nSamuel Fuentes\nsamufuentesp@gmail.com · +34 673 979 119\nPortfolio: https://flako-dev.vercel.app\nGitHub: https://github.com/NotSaam\nLinkedIn: https://www.linkedin.com/in/notsaam"
+ },
+ {
+  "k": "aircury",
+  "empresa": "Aircury",
+  "puesto": "Candidatura espontánea – Desarrollador web (PHP / JavaScript)",
+  "to": "info@aircury.com",
+  "url": "https://aircury.com",
+  "mod": "Remoto",
+  "riesgo": "Medio: sin vacante publicada; web y clientes en inglés, es probable que pidan más inglés que B1",
+  "cuerpo": "Hola, equipo de Aircury:\n\nOs escribo por si encaja un desarrollador web junior-intermedio. Me gusta que hagáis software a medida para educación y entidades sin ánimo de lucro desde hace más de veinte años, y que habléis de software «ético»: prefiero trabajar en producto que le sirve a alguien.\n\nDesarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil durante más de dos años. En KRIT0S uso Laravel 12, Vue 3, PostgreSQL y Redis, con 60 tests en Pest, CI y Docker. Y KAIR0S (kair0s.es) es mi SaaS en producción para clubes de fútbol, con React, TypeScript, FastAPI y PostgreSQL.\n\nCon honestidad: mi inglés es B1; leo y escribo documentación sin problema, pero me falta soltura hablando y lo estoy mejorando. No he trabajado con nubes públicas. Tengo el CFGS de DAW. Vivo en Galicia y busco trabajo en remoto, con disponibilidad inmediata. Adjunto mi CV.\n\nUn saludo,\nSamuel Fuentes\nsamufuentesp@gmail.com · +34 673 979 119\nPortfolio: https://flako-dev.vercel.app\nGitHub: https://github.com/NotSaam\nLinkedIn: https://www.linkedin.com/in/notsaam"
+ },
+ {
+  "k": "kenmei",
+  "empresa": "Kenmei Technologies",
+  "puesto": "Candidatura espontánea – Desarrollador Python / agentes de IA",
+  "to": "contact@kenmei.ai",
+  "url": "https://www.kenmei.ai",
+  "mod": "Remoto",
+  "riesgo": "Medio: sin vacante publicada; sector telecomunicaciones, que no conoce; inglés B1",
+  "cuerpo": "Hola, equipo de Kenmei:\n\nOs escribo por si encaja un desarrollador junior-intermedio. De vuestra web me quedo con una frase: los agentes proponen y vuestros ingenieros deciden. Es la manera de usar agentes de IA en la que creo.\n\nHe publicado mcp-sql-guard, un servidor MCP que limita las consultas que un agente puede ejecutar contra una base de datos, pensado para que la decisión siga siendo de una persona. PHAR0S es un monorepo Next.js + FastAPI con RAG, RBAC y observabilidad con OpenTelemetry, Prometheus y Grafana. Y mantengo en producción KAIR0S (kair0s.es), con FastAPI y PostgreSQL. Trabajo con Python desde hace unos dos años.\n\nCon honestidad: no conozco las redes móviles por dentro, no he usado PySpark ni nubes públicas, y mi inglés es B1. Tengo el CFGS de DAW y el CFGM de Sistemas Microinformáticos y Redes, y curso un máster en Ciberseguridad e IA. Vivo en Galicia y busco trabajo en remoto; disponibilidad inmediata. Adjunto mi CV.\n\nUn saludo,\nSamuel Fuentes\nsamufuentesp@gmail.com · +34 673 979 119\nPortfolio: https://flako-dev.vercel.app\nGitHub: https://github.com/NotSaam\nLinkedIn: https://www.linkedin.com/in/notsaam"
+ }
+]

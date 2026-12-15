@@ -1,0 +1,11 @@
+Hola, equipo de OSIX Tech:
+
+Os escribo con una candidatura espontánea. Me gusta mucho vuestro enfoque: empezar por el proceso real de cada pyme, integraros con lo que ya usa y publicar cifras medidas con sus límites, como en el caso de la cooperativa láctea. Es la forma honesta de hacer IA aplicada, y es lo que quiero hacer.
+
+Soy desarrollador full stack de Baio, en la Costa da Morte. Construí PHAR0S, un monorepo con Next.js y FastAPI que incluye RAG, SSO/MFA/RBAC y observabilidad con OpenTelemetry y Grafana, y mcp-sql-guard, un servidor MCP para que agentes de IA consulten bases de datos de forma segura. KAIR0S es un SaaS en producción con FastAPI y PostgreSQL con RLS. Además estoy cursando un máster en Ciberseguridad e IA, que encaja con la parte de backend seguro y agentes que hacéis.
+
+Puedo trabajar en vuestra oficina de Santiago o en remoto. Tengo disponibilidad inmediata. Adjunto mi CV.
+
+Samuel Fuentes
+samufuentesp@gmail.com · +34 673 979 119
+https://flako-dev.vercel.app · https://github.com/NotSaam · https://www.linkedin.com/in/notsaam

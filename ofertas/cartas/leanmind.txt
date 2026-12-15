@@ -1,0 +1,11 @@
+Hola, equipo de Lean Mind:
+
+Os escribo porque me gusta cómo entendéis el oficio: software sostenible, pair programming, TDD y una primera entrevista programando juntos en lugar de un test de preguntas. Quiero trabajar en un equipo donde la calidad del código se cuida y se enseña, y vuestra apuesta por la formación (y el podcast) me dice que eso es lo que hacéis.
+
+Soy desarrollador full stack. En KRIT0S, una aplicación de informes de pentest con Laravel 12, Vue 3/Inertia y PostgreSQL, escribí 60 tests con Pest y monté CI con Docker. En KAIR0S, un SaaS multi-club en producción, trabajo con Next.js, React, TypeScript, FastAPI y PostgreSQL con RLS. También he desarrollado mcp-sql-guard, un servidor MCP para agentes de IA.
+
+Con honestidad: TDD estricto lo he practicado en proyectos propios, no en un equipo grande, y es justo lo que quiero aprender a hacer bien. Vivo en Galicia, busco trabajar en remoto y tengo disponibilidad inmediata. Adjunto mi CV.
+
+Samuel Fuentes
+samufuentesp@gmail.com · +34 673 979 119
+https://flako-dev.vercel.app · https://github.com/NotSaam · https://www.linkedin.com/in/notsaam

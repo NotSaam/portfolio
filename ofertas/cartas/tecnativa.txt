@@ -1,0 +1,11 @@
+Hola, equipo de Tecnativa:
+
+En vuestra página de empleo animáis a enviar una solicitud espontánea, así que aquí va la mía. Me atrae trabajar en uno de los equipos que más contribuyen a Odoo en el mundo, con un compromiso real con el código abierto y la OCA.
+
+Soy desarrollador full stack y Python es uno de mis lenguajes principales. En KAIR0S, un SaaS multi-club en producción, trabajo con FastAPI y PostgreSQL con RLS y con Next.js, React y TypeScript. En KRIT0S usé Laravel 12, Vue 3, PostgreSQL, Redis y Docker, con tests y CI. Antes desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil (Negreira), de 2022 a 2024.
+
+Con honestidad: no he trabajado con Odoo, pero sí con su base, Python y PostgreSQL, y me encantaría aprender el framework y contribuir upstream. Vivo en Galicia, busco trabajar en remoto y tengo disponibilidad inmediata. Adjunto mi CV.
+
+Samuel Fuentes
+samufuentesp@gmail.com · +34 673 979 119
+https://flako-dev.vercel.app · https://github.com/NotSaam · https://www.linkedin.com/in/notsaam

@@ -1,0 +1,11 @@
+Hola, equipo de Talento y Personas de Optare Solutions:
+
+Os envío mi perfil para vuestro Talent Pool. Soy desarrollador full stack y me interesa el área de Operaciones y Delivery: los sistemas OSS/BSS de operadoras son, en el fondo, integraciones, APIs y datos que tienen que cuadrar, y eso es lo que más hago.
+
+En KAIR0S, un SaaS multi-club que tengo en producción, monté el backend con FastAPI y PostgreSQL con seguridad por filas, y la integración con servicios externos y procesos de vídeo con FFmpeg. En KRIT0S (Laravel, Vue, Redis, Docker) trabajo con CI y 60 tests automáticos. Antes desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil (2022–2024) y fui técnico informático en el Concello de Ponteceso.
+
+Con honestidad: no he trabajado con plataformas de telecomunicaciones ni con los estándares del TM Forum, y mi inglés es B1. Aprendo rápido y me encaja vuestra cultura de Continuous Learning. Vivo en A Coruña provincia, me interesa el teletrabajo y tengo disponibilidad inmediata.
+
+Samuel Fuentes
+samufuentesp@gmail.com · +34 673 979 119
+https://flako-dev.vercel.app · https://github.com/NotSaam · https://www.linkedin.com/in/notsaam

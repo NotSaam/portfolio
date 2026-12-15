@@ -1,0 +1,11 @@
+Hola, equipo de Kaleidos:
+
+Os escribo con una candidatura espontánea porque Penpot es el tipo de producto en el que quiero trabajar: open source, pensado para que diseño y código hablen el mismo idioma, y construido por un equipo horizontal que trabaja en remoto.
+
+Soy desarrollador full stack. En KAIR0S, un SaaS multi-club en producción, trabajo con Next.js, React y TypeScript en el frontend y con FastAPI y PostgreSQL (con RLS) en el backend. En KRIT0S usé Laravel, Vue 3, PostgreSQL y Redis, con tests y CI. También he construido mcp-sql-guard, un servidor MCP para que agentes de IA consulten bases de datos con seguridad, algo que encaja con la forma en que las herramientas de diseño se están abriendo a la IA y a los plugins.
+
+Con honestidad: no he programado en Clojure ni ClojureScript; me encantaría aprenderlo. Veo encaje en un puesto junior o intermedio de frontend, plugins/integraciones o full stack. Vivo en Galicia, trabajo en horario CET y tengo disponibilidad inmediata.
+
+Samuel Fuentes
+samufuentesp@gmail.com · +34 673 979 119
+https://flako-dev.vercel.app · https://github.com/NotSaam · https://www.linkedin.com/in/notsaam

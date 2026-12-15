@@ -1,0 +1,7 @@
+Hola, equipo de Secture: me encaja vuestra mezcla de producto, IA generativa y ciberseguridad, y que miréis cómo piensa alguien más que su currículum.
+
+Soy desarrollador full stack con más de 2 años de experiencia profesional (Servicio Móvil, 2022–2024, PHP y JavaScript) y proyectos propios en producción. KAIR0S es un SaaS multi-club con Next.js 16, React 19, TypeScript, FastAPI y PostgreSQL con RLS. En KRIT0S, una app de informes de pentest, usé Laravel 12, Vue 3, PostgreSQL, Redis, Docker, 60 tests con Pest y CI. En IA aplicada he construido PHAR0S (RAG con Next.js y FastAPI, SSO/MFA/RBAC) y mcp-sql-guard, un servidor MCP para agentes; trabajo a diario con Claude Code. Estoy cursando un máster en Ciberseguridad e IA.
+
+Encajo sobre todo en full stack o IA aplicada. Vivo en Galicia y busco trabajar en remoto; disponibilidad inmediata.
+
+Portfolio: https://flako-dev.vercel.app · GitHub: https://github.com/NotSaam · LinkedIn: https://www.linkedin.com/in/notsaam

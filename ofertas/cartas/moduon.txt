@@ -1,0 +1,11 @@
+Hola, equipo de Moduon:
+
+Os escribo con una candidatura espontánea, como sugerís en vuestra página de empleo. Me atrae que trabajéis 100% en remoto sin perder la cercanía del trabajo en equipo, y vuestro enfoque en implantar, rescatar y acompañar sistemas Odoo para que funcionen sin interrupciones.
+
+Soy desarrollador full stack y Python es uno de mis lenguajes principales. En KAIR0S, un SaaS multi-club en producción, trabajo con FastAPI y PostgreSQL con RLS en el backend y con Next.js, React y TypeScript en el frontend. En KRIT0S usé Laravel 12, Vue 3, PostgreSQL, Redis y Docker, con tests y CI. Antes desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil (Negreira), de 2022 a 2024.
+
+Con honestidad: no he trabajado con Odoo, pero sí con Python y PostgreSQL, y aprendo rápido. Vivo en Galicia y tengo disponibilidad inmediata. Adjunto mi CV.
+
+Samuel Fuentes
+samufuentesp@gmail.com · +34 673 979 119
+https://flako-dev.vercel.app · https://github.com/NotSaam · https://www.linkedin.com/in/notsaam

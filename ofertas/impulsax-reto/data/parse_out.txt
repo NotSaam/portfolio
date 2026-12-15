@@ -1,0 +1,46 @@
+entradas totales: 30326 | candidatas: 45 | <límite: 21
+- 2434.3 | cpv=True kw=False | PUB | S-04790-2026 | Compras de la Corporación de Radio y Televisi | Londres - Linea Internet Fibra y Firewall Protección de Red | 72411000
+- 14235.8 | cpv=True kw=True | PUB | PR-2027-50 | Departament de la Presidència | Servei de prestació de treballs tècnics de gestió documental especialitzat per anonimitzar | 72512000
+- 15185.56 | cpv=True kw=False | PUB | LIC_000014/2026 | Consejería Delegada de Servicios Informáticos | Subministrament d´equipament informàtic i llicència d´Autocad LT. | 30200000,32420000,30230000
+- 21098.0 | cpv=True kw=True | PUB | 26/ANT/59252 | Rectorado de la Universidad de Sevilla | Suministro final de la licencia Signals ChemDraw University Edition Medium 151 a 300 usuar | 48000000
+- 22000.0 | cpv=True kw=False | PUB | 2611MS04 | Corporació Catalana de Mitjans Audiovisuals,  | Renovar per un any més la subscripció de les llicències de RedHat actuals. * 17 Red Hat En | 48700000
+- 23170.0 | cpv=True kw=True | PUB | 310/26 | Junta de Gobierno del Ayuntamiento de Santand | Suministro de Licencias DocuWare y bolsa de horas para actuaciones técnicas de la platafor | 48218000
+- 25200.0 | cpv=True kw=False | PUB | 2026000129/SERV/HAC | Concejalía Delegada de Modernización Administ | Servicio de mantenimiento del sistema de control de presencia y de las tabletas de firma e | 72500000,72267000,72200000
+- 25938.99 | cpv=True kw=False | PUB | 1126.1026R | Presidencia de la Diputación Provincial de Cá | Suministro e instalación del sistema de megafonía. | 48952000
+- 28181.76 | cpv=True kw=True | PUB | CONMIX-0310/2026 | Ajuntament de Reus | L’objecte del contracte és el subministrament d’un sistema de digitalització i classificac | 72212220,48983000,72420000
+- 29040.0 | cpv=True kw=True | PUB | PcPG/2026/829652 | Axencia para a Modernización Tecnolóxica de G | AMT-2027-0009: Contratación del suministro de las suscripciones del software comercial par | 48000000
+- 32793.0 | cpv=True kw=False | PUB | 914787/26 | Àrea Metropolitana de Barcelona | Contracte administratiu de subministrament consistent en la subscripció de llicencies del  | 48000000
+- 33600.0 | cpv=True kw=True | PUB | 2026CONTRA000112 | Teniente de Alcalde de Contratación del Ayunt | La  adquisición de tres licencias de Autodesk Architecture, Engineering and Construcction  | 48321000
+- 44628.09 | cpv=True kw=True | PUB | 2026/CO_SSUM/0046 | Ayuntamiento de Vitoria-Gasteiz-Concejala Del | Renovación soporte y mantenimiento de 10 licencias perpetuas CA-PLEX | 48218000
+- 57600.0 | cpv=True kw=True | PUB | 8004330008-2026-0011604 | Diputació de Tarragona | L’objecte d’aquest contracte és el subministrament de la plataforma GLPI en modalitat SaaS | 48331000
+- 57953.8 | cpv=True kw=True | PUB | 006_26001719 | Institut de Cultura de Barcelona | Les prestacions consisteixen en el servei d’oficina tècnica especialitzada per donar supor | 72220000
+- 60450.0 | cpv=True kw=True | PUB | 2026-065 | Gerencia Calviá 2000 | Contrato mixto de suministro en modalidad SAAS de la aplicación de gestión de recursos hum | 48450000,48900000,48000000
+- 500.0 | cpv=False kw=True | PUB | 2026/5/S806 Fregenal de la Sierra | Alcaldia del Ayuntamiento de Fregenal de la S | Licencia de uso común especial de la caseta municipal para fiesta de nochevieja 2026 | 70200000
+- 6800.0 | cpv=False kw=True | PUB | 1216/2026 | Alcaldía del Ayuntamiento de Torrenueva Costa | Licencia de uso común especial del dominio público para la instalación y explotación de la | 55410000
+- 12100.0 | cpv=False kw=True | PUB | 0008-26GPSU | Gerencia de Servicios Comunitarios de Molina  | Alquiler de plataformas elevadoras en regimen alquiler sin conductor para las actividades  | 34952000
+- 28820.96 | cpv=False kw=True | PUB | 300/2026/00590 | Área de Gobierno de Cultura, Turismo y Deport | Contrato de suministro de una plataforma para la gestión de clubs de lectura virtuales y l | 30211300
+- 45700.0 | cpv=False kw=True | PUB | 962/2026 | Parlamento Vasco-Mesa del Parlamento Vasco | Servicios de mantenimiento de equipos y aplicaciones informáticas | 50323000
+X 78387.0 | cpv=True kw=False | PUB | 2026_052 | Rectorado de la Universidad Miguel Hernández  | Servicio de actualización del sistema de control  BMS existente en las instalaciones del e | 72000000
+X 87920.64 | cpv=True kw=False | PUB | 172/2026/148 | Junta de Gobierno del Ayuntamiento de Paterna | Renovación del sistema de seguridad perimetral (firewall) | 48730000,32420000
+X 116582.0 | cpv=True kw=True | PUB | 26/ANT/61612 | Rectorado de la Universidad de Sevilla | Suministro de Licencia de Usuario Final Campus con cobertura de servicios de mantenimiento | 48000000
+X 117237.45 | cpv=True kw=False | PUB | PSS/2026/0000104435 | Consejería de Economía, Empleo y Transformaci | Servicio de inteligencia comercial para la búsqueda activa de inversores y captación de pr | 72221000,79400000
+X 125000.0 | cpv=True kw=True | PUB | ARC-2027-48 | Agència de Residus de Catalunya | Contratación de los servicios de dinamización, mantenimiento informático y servicio de hel | 72267000,90713000
+X 133391.4 | cpv=True kw=False | PUB | EJIE-2026-154 | EJIE, S.A. - Sociedad Informática del Gobiern | Suministro suscripciones para Productos Microsoft 2027. | 48920000
+X 147105.0 | cpv=True kw=False | PUB | TEC0007314 | Tecnologías y Servicios Agrarios S.A.,S.M.E., | Contratación del suministro, instalación, integración, configuración, y puesta en marcha,  | 48810000
+X 205811.14 | cpv=True kw=False | PUB | EJIE-2026-149 | EJIE, S.A. - Sociedad Informática del Gobiern | Servicios de Mantenimiento Evolutivo del Sistema Registro General de Aguas de la Agencia V | 72212481
+X 215356.85 | cpv=True kw=False | PUB | Serv.-2026/006 | Presidencia de la Diputación Provincial de Má | Contrato de servicio de desarrollo y ejecución del programa de gestión de las herramientas | 79340000,92400000,79341200
+X 235000.0 | cpv=True kw=True | PUB | 2026-04650 | Dirección General Económico-Financiera de la  | Servicio prueba de concepto de la plataforma virtualizacion tarjetas sin contacto (tsc) | 72611000
+X 256724.0 | cpv=True kw=False | PUB | 43763/2026 | Alcaldía del Ayuntamiento de Algeciras | SRA - Contratación de un Sistema EDR y trazabilidad del dato para el Ayto. de Algeciras | 72263000,72611000,72265000
+X 336000.0 | cpv=True kw=False | PUB | 5100077608 MAD-26-10-29 Serv Soport evalua proveed | Comité Central de Compras de Navantia S.A., S | Servicios de Soporte para evaluación de proveedores | 72600000
+X 447091.0 | cpv=True kw=False | PUB | 2025/26 | Alcaldía del Ayuntamiento de Manacor | Subministrament d'una aplicació informàtica per a la gestió tributària, recaptació voluntà | 48000000,72000000
+X 675000.0 | cpv=True kw=False | PUB | P4103400J-2026/000463-PCA | Alcaldía del Ayuntamiento de Coria del Río | Suministro, instalación, integración y puesta en servicio de las soluciones de territorio  | 35125300,34970000,45233294
+X 739656.0 | cpv=True kw=False | PUB | EXPT26-00040 | Sociedad Andaluza para el Desarrollo de las T | implantación del erp microsoft dynamics 365 business central | 72212451
+X 809011.33 | cpv=True kw=False | PUB | CONTR 2026 0000185738 | Instituto de Estadística y Cartografía de And | sistema integral longitudinal de base empresarial (silbe) | 72000000
+X 1302336.0 | cpv=True kw=True | PUB | 2026/22706/034 | Dirección de la Agencia Española de Medicamen | Servicio informático para la gestión del espacio de datos BIFAP (Base de Datos para la Inv | 72320000
+X 1937180.53 | cpv=True kw=False | PUB | 202600000099 | Comisionado para el Mercado de Tabacos | Servicio de gestión y ordenación documental | 79500000,72512000,79995100
+X 4212936.81 | cpv=True kw=True | PUB | 002_26000121 | Institut Municipal Barcelona Innovació i Tecn | Evolució i renovació i manteniment i explotació de l’actual plataforma multicanal d’atenci | 72267100
+X 163152.7 | cpv=False kw=True | PUB | 3401-34P-1-2027-17392 | Gerencia de Asistencia Sanitaria del Bierzo | Servicio de recogida y transporte del personal sanitario que realiza atención continuada e | 60112000,60120000
+X 190000.0 | cpv=False kw=True | PUB | 2026/0052/071/09 | Diputación Foral de Bizkaia-Diputada Foral de | Contrato de servicios para gestión, creación de contenidos y dinamización digital de las w | 79341000
+X 433145.25 | cpv=False kw=True | PUB | C51260826003 | Dirección General de Carreteras | OC-B-26003; 51.848/26 Sustitución de los sistemas de contención existentes para adaptarlos | 45233000
+X 605801.22 | cpv=False kw=True | PUB | 3.26/20810.0070 | ADIF Alta Velocidad - Presidencia | Obras de ejecución del proyecto de mejora y acondicionamiento de drenajes longitudinales d | 45240000
+X 5000000.0 | cpv=False kw=True | PUB | UGR/2026/0114 | Rectorado de la Universidad de Granada | Adquisición de un Sistema de Inteligencia Artificial Generativa. | 30211100,30233000,32413100

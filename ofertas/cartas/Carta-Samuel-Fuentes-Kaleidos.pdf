@@ -1,0 +1,53 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 1345 >>
+stream
+BT /F1 11 Tf 14 TL 60 790 Td
+(Hola, equipo de Kaleidos:) Tj T*
+() Tj T*
+(Os escribo con una candidatura espontánea porque Penpot es el tipo de producto en el que) Tj T*
+(quiero trabajar: open source, pensado para que diseño y código hablen el mismo idioma, y) Tj T*
+(construido por un equipo horizontal que trabaja en remoto.) Tj T*
+() Tj T*
+(Soy desarrollador full stack. En KAIR0S, un SaaS multi-club en producción, trabajo con) Tj T*
+(Next.js, React y TypeScript en el frontend y con FastAPI y PostgreSQL \(con RLS\) en el) Tj T*
+(backend. En KRIT0S usé Laravel, Vue 3, PostgreSQL y Redis, con tests y CI. También he) Tj T*
+(construido mcp-sql-guard, un servidor MCP para que agentes de IA consulten bases de) Tj T*
+(datos con seguridad, algo que encaja con la forma en que las herramientas de diseño se) Tj T*
+(están abriendo a la IA y a los plugins.) Tj T*
+() Tj T*
+(Con honestidad: no he programado en Clojure ni ClojureScript; me encantaría aprenderlo.) Tj T*
+(Veo encaje en un puesto junior o intermedio de frontend, plugins/integraciones o full) Tj T*
+(stack. Vivo en Galicia, trabajo en horario CET y tengo disponibilidad inmediata.) Tj T*
+() Tj T*
+(Samuel Fuentes) Tj T*
+(samufuentesp@gmail.com · +34 673 979 119) Tj T*
+(https://flako-dev.vercel.app · https://github.com/NotSaam ·) Tj T*
+(https://www.linkedin.com/in/notsaam) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001638 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+1735
+%%EOF

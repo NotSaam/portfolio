@@ -1,0 +1,11 @@
+Hola, equipo de talento de Plexus Tech:
+
+Me presento a la oferta de Desarrollador/a Full Stack React + Python en Santiago de Compostela. Pedís APIs REST con Python, React, PostgreSQL, Docker y Git/GitHub, y es justo el stack con el que trabajo a diario. En KAIR0S, un SaaS multi-club en producción, desarrollo el backend con FastAPI y PostgreSQL (con RLS y migraciones) y el frontend con React, Next.js y TypeScript. En KRIT0S, una aplicación de informes de pentest, usé Docker, PostgreSQL y CI con tests. Antes trabajé en Servicio Móvil (Negreira), de 2022 a 2024, desarrollando aplicaciones web con PHP y JavaScript.
+
+También me encaja vuestro modelo Flexology: vivo en Baio (Costa da Morte), resido en Galicia y puedo ir a la oficina de Santiago el día semanal que pedís. Node.js, que valoráis, también lo he usado.
+
+Tengo disponibilidad inmediata. Adjunto mi CV.
+
+Samuel Fuentes
+samufuentesp@gmail.com · +34 673 979 119
+https://flako-dev.vercel.app · https://github.com/NotSaam · https://www.linkedin.com/in/notsaam

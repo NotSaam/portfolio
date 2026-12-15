@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "portfolio",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["vite", "--port", "5179", "--strictPort"],
+      "port": 5179
+    },
+    {
+      "name": "synerg0s",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "F:/SYNERG0S", "run", "dev", "--", "--port", "3210"],
+      "port": 3210
+    }
+  ]
+}

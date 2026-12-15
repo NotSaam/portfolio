@@ -1,0 +1,212 @@
+[
+ {
+  "k": "2s",
+  "empresa": "2S Consulting",
+  "puesto": "Diseñador Web – Desarrollador Front-End (y Programador PHP)",
+  "to": "info@2sconsulting.es",
+  "url": "https://www.2sconsulting.es/noticias/disenador-web-desarrollador-front-end",
+  "mod": "100% teletrabajo (Binéfar, Huesca)",
+  "riesgo": "Medio: Prestashop, WooCommerce y Adobe sin acreditar",
+  "cuerpo": "Hola, equipo de 2S Consulting:\n\nOs escribo por la oferta de Diseñador Web – Desarrollador Front-End (y, si sigue abierta, por la de Programador PHP). Buena parte de vuestro stack es el mío: de 2022 a 2024 desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil, y en KRIT0S construí una aplicación con Laravel 12, Vue 3, PostgreSQL y Redis, con 60 tests en Pest, CI y Docker sobre Linux. Además mantengo en producción KAIR0S (kair0s.es), un SaaS para clubes de fútbol hecho con Next.js, TypeScript y FastAPI.\n\nMe atrae que llevéis desde 2005 uniendo desarrollo y negocio digital con vuestra metodología Creactive Thinking, y que apostéis por el teletrabajo al 100 %.\n\nCon honestidad: no puedo acreditar experiencia con Prestashop, WooCommerce ni la suite de Adobe, y mi perfil es más de desarrollo que de diseño gráfico; sí maqueto con HTML5, CSS y JavaScript. Vivo en Galicia y tengo disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "arsys",
+  "empresa": "Arsys",
+  "puesto": "Candidatura espontánea – Soporte técnico / Desarrollador Node.js",
+  "to": "empleo@arsys.es",
+  "url": "https://www.arsys.es/quienes-somos/trabajo",
+  "mod": "Teletrabajo 100% o híbrido",
+  "riesgo": "Medio: sin vacante junior concreta; no ha usado C++",
+  "cuerpo": "Hola, equipo de Arsys:\n\nOs envío mi candidatura espontánea, tal como proponéis en vuestra página de empleo, para puestos de soporte técnico o de desarrollo con Node.js. Soy técnico en Sistemas Microinformáticos y Redes y técnico superior en Desarrollo de Aplicaciones Web; trabajé como técnico informático en el Concello de Ponteceso y después desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil. Hoy mantengo en producción KAIR0S (kair0s.es), un SaaS con Next.js, FastAPI y PostgreSQL, y en mis proyectos trabajo a diario con Linux, Docker, Node.js y CI.\n\nMe interesa Arsys por ser un proveedor de hosting y cloud de referencia en España, hoy dentro de IONOS, y porque ofrecéis teletrabajo al 100 %.\n\nCon honestidad: no he trabajado con C++, que aparece en alguna de vuestras vacantes de Node.js. Vivo en Galicia, me adapto a turnos y tengo disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "genially",
+  "empresa": "Genially",
+  "puesto": "Candidatura espontánea – Desarrollador full stack / frontend",
+  "to": "rrhh@genial.ly",
+  "url": "https://genially.com/es/unete-al-equipo/",
+  "mod": "Remoto («trabaja desde donde quieras»)",
+  "riesgo": "Medio: sin vacantes abiertas; equipo global (inglés B1)",
+  "cuerpo": "Hola, equipo de Genially:\n\nSé que ahora mismo no tenéis vacantes abiertas, pero os dejo mi candidatura espontánea como desarrollador full stack o frontend por si surge algo. Mi terreno es el producto web: mantengo en producción KAIR0S (kair0s.es), un SaaS multi-club de fútbol que he construido de principio a fin con Next.js 16, React 19, TypeScript, FastAPI y PostgreSQL, con PWA y procesado de vídeo. También tengo KRIT0S (Laravel 12 y Vue 3, con tests y CI) y un portfolio en React con Vitest.\n\nMe atrae Genially porque es una herramienta de contenido interactivo hecha en España que usan millones de personas, y porque dejáis trabajar desde donde cada uno quiera con horario flexible.\n\nCon honestidad: mi inglés es B1, suficiente para documentación y trabajo escrito, pero no fluido. Vivo en Galicia y tengo disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "rainmakers",
+  "empresa": "Rainmakers",
+  "puesto": "Candidatura espontánea – Desarrollador PHP / Python / Frontend",
+  "to": "rrhh@werainmakers.com",
+  "url": "https://www.werainmakers.com/trabaja-en-rainmakers",
+  "mod": "Remoto, híbrido o presencial a elegir",
+  "riesgo": "Medio: sin vacante abierta",
+  "cuerpo": "Hola, equipo de Rainmakers:\n\nOs escribo con una candidatura espontánea como desarrollador. En vuestra web contáis que el equipo reúne perfiles de PHP, Python y frontend, y son justo los tres frentes en los que trabajo: desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil de 2022 a 2024; en KRIT0S usé Laravel 12 con Vue 3, PostgreSQL, Redis, 60 tests en Pest y CI; y KAIR0S (kair0s.es), mi SaaS en producción, combina FastAPI en Python con Next.js y TypeScript.\n\nMe gusta que dejéis elegir entre remoto, híbrido o presencial, y que más de la mitad de vuestros puestos de liderazgo los ocupen mujeres: dice mucho de cómo cuidáis el equipo.\n\nCon honestidad: vengo de proyectos pequeños y de producto propio, no de consultoría para grandes cuentas. Vivo en Galicia, busco trabajar en remoto y tengo disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "uniqoders",
+  "empresa": "Uniqoders",
+  "puesto": "Candidatura espontánea – Desarrollador full stack",
+  "to": "hi@uniqoders.com",
+  "url": "https://uniqoders.com/",
+  "mod": "No indica (León); se pregunta por remoto",
+  "riesgo": "Medio: sin vacante; dirección genérica; remoto sin confirmar",
+  "cuerpo": "Hola, equipo de Uniqoders:\n\nOs escribo con una candidatura espontánea como desarrollador full stack. Al leer vuestro stack (Vue, React, TypeScript, PHP, Laravel, Python, Node.js, Flask y PostgreSQL) me encontré con la lista casi exacta de lo que uso: KRIT0S es una aplicación de informes de pentest con Laravel 12, Vue 3, PostgreSQL y Redis, con 60 tests en Pest, CI y Docker; KAIR0S (kair0s.es) es un SaaS en producción con Next.js, TypeScript, FastAPI y PostgreSQL; y de 2022 a 2024 desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil.\n\nMe llamó la atención que, además de trabajar para clientes, hayáis creado un producto propio como Modular DS: construir y mantener producto es lo que más disfruto.\n\nCon honestidad: vivo en Galicia y busco trabajar en remoto; no sé si encaja con vuestra forma de trabajar desde León, así que os lo pregunto directamente. Disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "solbyte",
+  "empresa": "Solbyte",
+  "puesto": "Maquetador Web Junior / Desarrollador Web",
+  "to": "rrhh@solbyte.com",
+  "url": "https://www.solbyte.com/es/empleo",
+  "mod": "No indica (Málaga); se pregunta por remoto",
+  "riesgo": "Medio: remoto sin confirmar; WordPress y Prestashop sin acreditar",
+  "cuerpo": "Hola, equipo de Solbyte:\n\nOs escribo por la vacante de Maquetador Web Junior de vuestra página de empleo, y también por si encajo en desarrollo web con PHP. De 2022 a 2024 desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil, maquetando con HTML, CSS y JavaScript. Después he construido KRIT0S, una aplicación con Laravel 12, Vue 3 y PostgreSQL, con tests y CI, y KAIR0S (kair0s.es), un SaaS en producción con Next.js y TypeScript cuya interfaz he maquetado yo y funciona como PWA.\n\nMe gusta que, además del software a medida, tengáis productos propios como Novatrans, BarberApp o GastroApp.\n\nCon honestidad: no puedo acreditar experiencia con WordPress ni Prestashop, que pedís en los puestos de desarrollador. Vivo en Galicia y busco trabajar en remoto; os lo digo desde el principio por si no es posible desde Málaga. Disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "teimas",
+  "empresa": "Teimas",
+  "puesto": "Candidatura espontánea – Desarrollador full stack",
+  "to": "empleo@teimas.com",
+  "url": "https://www.teimas.com/empleo",
+  "mod": "Santiago de Compostela (no indica modalidad)",
+  "riesgo": "Medio: sin vacante abierta; stack no publicado",
+  "cuerpo": "Hola, equipo de Teimas:\n\nOs envío mi candidatura espontánea como desarrollador full stack. Me interesa Teimas porque hacéis producto SaaS desde Santiago: Teixo lleva la gestión de residuos de muchas empresas, y ese tipo de software, con muchos clientes sobre una misma plataforma, es el que más me gusta construir. Mantengo en producción KAIR0S (kair0s.es), un SaaS multi-club con Next.js, TypeScript, FastAPI y PostgreSQL con seguridad a nivel de fila para aislar los datos de cada cliente. También he hecho KRIT0S (Laravel 12, Vue 3, 60 tests y CI) y trabajé de 2022 a 2024 desarrollando aplicaciones web con PHP y JavaScript en Servicio Móvil.\n\nCon honestidad: no conozco vuestro stack concreto, porque no lo publicáis, ni el sector de los residuos; sí aprendo rápido y con ganas. Tengo piso en Santiago, así que puedo trabajar en vuestra oficina, y disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "situm",
+  "empresa": "Situm",
+  "puesto": "Candidatura espontánea – Desarrollador full stack / backend",
+  "to": "jobs@situm.com",
+  "url": "https://situm.com/es/unete-al-equipo/",
+  "mod": "Santiago de Compostela (no indica modalidad)",
+  "riesgo": "Medio: sin vacante confirmada; inglés B1; stack no publicado",
+  "cuerpo": "Hola, equipo de Situm:\n\nOs envío mi candidatura espontánea como desarrollador full stack o backend. Situm es de las pocas empresas de Santiago que hace tecnología propia para todo el mundo, el posicionamiento en interiores, y me gustaría aportar en la parte web: paneles, APIs e integraciones. Mantengo en producción KAIR0S (kair0s.es), un SaaS con Next.js, TypeScript, FastAPI y PostgreSQL; en PHAR0S monté un monorepo con SSO, MFA, RBAC y observabilidad con OpenTelemetry, Prometheus y Grafana; y trabajé de 2022 a 2024 desarrollando aplicaciones web con PHP y JavaScript en Servicio Móvil.\n\nCon honestidad: mi inglés es B1, válido para documentación y comunicación escrita pero no fluido, y no he trabajado en desarrollo móvil nativo ni en algoritmos de localización. Tengo piso en Santiago, así que puedo trabajar en vuestra oficina, y disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "director11",
+  "empresa": "Director11",
+  "puesto": "Candidatura espontánea – Desarrollador (Node.js / web)",
+  "to": "rrhh@director11.com",
+  "url": "https://www.director11.com/jobs/",
+  "mod": "No indica; se pregunta por remoto",
+  "riesgo": "Medio-alto: núcleo Java/ZK no usado; oferta junior publicada es de 2021",
+  "cuerpo": "Hola, equipo de Director11:\n\nOs escribo porque hacemos lo mismo a distinta escala: software para clubes de fútbol. Yo he creado y mantengo en producción KAIR0S (kair0s.es), un SaaS multi-club con gestión del club, vídeo procesado con FFmpeg y aplicación PWA, hecho con Next.js, TypeScript, FastAPI y PostgreSQL. Conozco de primera mano lo que piden entrenadores y coordinadores, y me encantaría trabajar en una plataforma que usan clubes de primer nivel.\n\nDe vuestro stack domino la parte de Node.js y JavaScript; además desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil de 2022 a 2024.\n\nCon honestidad: no he trabajado con Java ni con ZK, ni en desarrollo nativo para Android o iOS, ni con AWS. Si tenéis sitio para alguien que entra por la parte web y de Node, aquí estoy. Vivo en Galicia, busco remoto y tengo disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "gesio",
+  "empresa": "Gesio",
+  "puesto": "Candidatura espontánea – Desarrollador web",
+  "to": "rrhh@gesio.com",
+  "url": "https://www.gesio.com/empleo",
+  "mod": "No indica; se pregunta por remoto",
+  "riesgo": "Medio: sin vacante; stack no publicado",
+  "cuerpo": "Hola, equipo de Gesio:\n\nOs envío mi candidatura espontánea como desarrollador web. Lleváis más de veinte años haciendo software de gestión online para pymes, con más de cuarenta módulos entre el ERP, el TPV y el SGA, y ese trabajo de producto, con muchas piezas que tienen que encajar con la base de datos, es el que conozco. De 2022 a 2024 desarrollé aplicaciones web de gestión con PHP, JavaScript y SQL en Servicio Móvil. Después construí KRIT0S (Laravel 12, Vue 3, PostgreSQL, 60 tests y CI) y KAIR0S (kair0s.es), un SaaS en producción con usuarios, roles y datos separados por cliente.\n\nCon honestidad: no he trabajado en un ERP ni en contabilidad o facturación, y no conozco vuestro stack concreto porque no lo publicáis. Vivo en Galicia y busco trabajar en remoto; os lo pregunto directamente por si es posible. Disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "neobookings",
+  "empresa": "Neobookings",
+  "puesto": "Candidatura espontánea – Desarrollador web",
+  "to": "rrhh@neobookings.com",
+  "url": "https://www.neobookings.com/nosotros",
+  "mod": "No indica; se pregunta por remoto",
+  "riesgo": "Medio: sin vacante; stack no publicado",
+  "cuerpo": "Hola, equipo de Neobookings:\n\nOs envío mi currículum, como invitáis a hacer en vuestra web, para un puesto de desarrollador web. Lleváis más de veinte años con vuestro motor de reservas para hoteles, y las reservas son un problema que he tocado: MENT0R es una aplicación de reservas que he desarrollado yo. Además mantengo en producción KAIR0S (kair0s.es), un SaaS con Next.js, TypeScript, FastAPI y PostgreSQL, y de 2022 a 2024 desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil.\n\nCon honestidad: no he trabajado en el sector hotelero ni con integraciones de channel managers o pasarelas de pago de ese volumen, y no conozco vuestro stack porque no lo publicáis. Vivo en Galicia y busco trabajar en remoto; os lo pregunto por si es posible. Disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "1millionbot",
+  "empresa": "1MillionBot",
+  "puesto": "Candidatura espontánea – Desarrollador de agentes IA",
+  "to": "info@1millionbot.com",
+  "url": "https://1millionbot.com/trabaja-con-nosotros/",
+  "mod": "No indica; se pregunta por remoto",
+  "riesgo": "Medio: sin vacante de desarrollo; no ha usado LangChain",
+  "cuerpo": "Hola, equipo de 1MillionBot:\n\nOs envío currículum y carta, como pedís en vuestra página, para trabajar en desarrollo de agentes de IA. Es lo que más he practicado este año: en PHAR0S construí un asistente con RAG sobre un monorepo de Next.js y FastAPI, con SSO, MFA, RBAC y trazas con OpenTelemetry; mcp-sql-guard es un servidor MCP que deja a un agente consultar bases de datos SQL con límites de seguridad; y trabajo a diario con Claude Code, skills, agentes y APIs de LLM. Estoy cursando además un máster en Ciberseguridad e IA.\n\nMe interesa 1MillionBot porque lleváis los asistentes conversacionales a organizaciones reales, que es donde un agente demuestra si sirve.\n\nCon honestidad: no he usado LangChain ni Watson; mis agentes están hechos sobre las APIs y sobre MCP. Vivo en Galicia, busco remoto y tengo disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "profesionalhosting",
+  "empresa": "ProfesionalHosting",
+  "puesto": "Candidatura espontánea – Soporte técnico / Programador PHP",
+  "to": "empleo@profesionalhosting.com",
+  "url": "https://www.profesionalhosting.com/empresa/trabaja-con-nosotros.html",
+  "mod": "No indica; se pregunta por remoto",
+  "riesgo": "Medio: categorías con 0 puestos ahora",
+  "cuerpo": "Hola, equipo de ProfesionalHosting:\n\nVeo que vuestras categorías de Soporte Técnico y Programador PHP no tienen puestos abiertos ahora, pero os dejo mi candidatura para cualquiera de las dos. Para soporte: soy técnico en Sistemas Microinformáticos y Redes, fui técnico informático en el Concello de Ponteceso y manejo a diario Linux, Docker y los despliegues de mis propios proyectos. Para PHP: desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil de 2022 a 2024 y construí KRIT0S con Laravel 12, PostgreSQL, Redis, tests y CI.\n\nMe encaja un hosting como el vuestro porque junta las dos cosas que sé hacer: entender el problema del cliente y resolverlo en el servidor.\n\nCon honestidad: no he trabajado antes en un proveedor de hosting ni he administrado paneles como cPanel o Plesk. Vivo en Galicia, busco remoto, me adapto a turnos y tengo disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "lucushost",
+  "empresa": "LucusHost",
+  "puesto": "Candidatura espontánea – Soporte técnico / Sistemas",
+  "to": "rrhh@lucushost.com",
+  "url": "https://www.lucushost.com/contacto",
+  "mod": "Lugo (no indica modalidad); se pregunta por remoto",
+  "riesgo": "Medio: sin vacante publicada; remoto sin confirmar",
+  "cuerpo": "Hola, equipo de LucusHost:\n\nOs envío mi candidatura espontánea para soporte técnico o sistemas. Soy gallego, de la Costa da Morte, y me gustaría trabajar en un hosting hecho en Galicia como el vuestro. Soy técnico en Sistemas Microinformáticos y Redes y técnico superior en Desarrollo de Aplicaciones Web; fui técnico informático en el Concello de Ponteceso y después desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil. Hoy despliego y mantengo mis propios proyectos con Linux, Docker, Node.js y PostgreSQL, así que entiendo los problemas de un cliente desde el lado del que programa.\n\nSé que dais soporte 24/7: me adapto a turnos, noches y fines de semana, y puedo atender en gallego y en castellano.\n\nCon honestidad: no he trabajado antes en un proveedor de hosting. Vivo en Baio (A Coruña) y busco trabajar en remoto; os lo pregunto por si es posible. Disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "sered",
+  "empresa": "Sered",
+  "puesto": "Candidatura espontánea – Soporte técnico",
+  "to": "rrhh@sered.net",
+  "url": "https://sered.net/nosotros",
+  "mod": "Barcelona (no indica modalidad); se pregunta por remoto",
+  "riesgo": "Medio: sin vacante publicada; remoto sin confirmar",
+  "cuerpo": "Hola, equipo de Sered:\n\nOs envío mi candidatura espontánea para soporte técnico. Destacáis que vuestro soporte es en español, y ahí puedo aportar: soy técnico en Sistemas Microinformáticos y Redes, fui técnico informático en el Concello de Ponteceso y, como desarrollador (PHP y JavaScript en Servicio Móvil, de 2022 a 2024), sé leer el error de una web y explicarlo sin jerga. Mis propios proyectos los despliego yo sobre Linux y Docker; uno de ellos, KAIR0S (kair0s.es), está en producción.\n\nCon honestidad: no he trabajado antes en un proveedor de hosting, dominios y correo, así que tendría que aprender vuestras herramientas internas. Vivo en Galicia y busco trabajar en remoto; os lo pregunto por si es posible desde fuera de Barcelona. Me adapto a turnos y tengo disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "sarenet",
+  "empresa": "Sarenet",
+  "puesto": "Candidatura espontánea – Soporte técnico / Sistemas / Desarrollo",
+  "to": "cv@sarenet.es",
+  "url": "https://www.sarenet.es/trabaja-con-nosotros",
+  "mod": "No indica; se pregunta por remoto",
+  "riesgo": "Medio: sin vacante listada; remoto sin confirmar",
+  "cuerpo": "Hola, equipo de Sarenet:\n\nOs envío mi currículum para puestos de soporte técnico, sistemas o desarrollo. Un operador que da servicio a empresas desde 1995, con más de 145 personas y unos 5.000 servidores, es un sitio donde se aprende de verdad, y es lo que busco. Soy técnico en Sistemas Microinformáticos y Redes y técnico superior en Desarrollo de Aplicaciones Web. Fui técnico informático en el Concello de Ponteceso y desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil. En PHAR0S monté observabilidad con OpenTelemetry, Prometheus y Grafana, y trabajo a diario con Linux, Docker y PostgreSQL. Curso además un máster en Ciberseguridad e IA.\n\nCon honestidad: no tengo experiencia profesional en redes de operador ni en voz. Vivo en Galicia y busco trabajar en remoto; os lo pregunto por si es posible. Me adapto a turnos y tengo disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "squareet",
+  "empresa": "SquareetLabs",
+  "puesto": "Candidatura espontánea – Desarrollador Laravel / full stack",
+  "to": "contacto@squareet.com",
+  "url": "https://www.squareet.com/cuentanos",
+  "mod": "Santiago de Compostela (no indica modalidad)",
+  "riesgo": "Medio: sin vacante; dirección genérica",
+  "cuerpo": "Hola, equipo de SquareetLabs:\n\nOs escribo con una candidatura espontánea como desarrollador Laravel o full stack. Llegué a vosotros por los paquetes que habéis publicado, LaravelVerifactu y LaravelToon: que un estudio de Santiago devuelva código a la comunidad de Laravel dice mucho de cómo trabajáis. Laravel es también mi terreno: en KRIT0S construí una aplicación de informes de pentest con Laravel 12, Vue 3 e Inertia, PostgreSQL y Redis, con 60 tests en Pest, CI y Docker, y de 2022 a 2024 desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil. En la parte de IA, que también ofrecéis, he hecho PHAR0S (RAG) y mcp-sql-guard (servidor MCP).\n\nCon honestidad: no he desarrollado apps móviles nativas, y sé que no tenéis una vacante publicada. Tengo piso en Santiago, así que puedo trabajar con vosotros en persona, y disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "ozono",
+  "empresa": "Ozono Multimedia",
+  "puesto": "Candidatura espontánea – Desarrollador Python / PHP",
+  "to": "ozono@ozonomultimedia.com",
+  "url": "https://www.ozonomultimedia.com/contacto/",
+  "mod": "O Milladoiro (no indica modalidad)",
+  "riesgo": "Medio: sin vacante; Odoo y Symfony no usados",
+  "cuerpo": "Hola, equipo de Ozono Multimedia:\n\nOs envío mi candidatura espontánea como desarrollador. Trabajáis con Python, PHP, PostgreSQL y JavaScript, que son las cuatro patas de lo que hago: de 2022 a 2024 desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil, en Negreira; KAIR0S (kair0s.es), mi SaaS en producción, tiene el backend en Python con FastAPI y PostgreSQL; y en KRIT0S usé Laravel 12 con tests y CI. También podría echar una mano en soporte técnico: soy técnico en Sistemas Microinformáticos y Redes y fui técnico informático en el Concello de Ponteceso.\n\nMe gusta que llevéis desde 2002 haciendo software a medida desde O Milladoiro para clientes como la Xunta, la CRTVG o la USC.\n\nCon honestidad: no he trabajado con Odoo ni con Symfony; con Symfony parto de Laravel, y Odoo lo aprendería desde Python. Tengo piso en Santiago, a un paso de vuestra oficina, y disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "dimensiona",
+  "empresa": "Dimensiona",
+  "puesto": "Candidatura espontánea – Desarrollador web / full stack",
+  "to": "info@dimensiona.com",
+  "url": "https://www.dimensiona.com/es/inicio/",
+  "mod": "Santiago de Compostela, Fontiñas (no indica modalidad)",
+  "riesgo": "Medio: sin vacante; proyectos para la Administración suelen ser Java/.NET",
+  "cuerpo": "Hola, equipo de Dimensiona:\n\nOs escribo desde el enlace «Únete al equipo» de vuestra web, con una candidatura espontánea como desarrollador web o full stack. Lleváis más de veinte años desarrollando en Santiago para clientes como AMTEGA, Abanca o la Cidade da Cultura, y me gustaría entrar en una de vuestras células ágiles. Lo que aporto: mantengo en producción KAIR0S (kair0s.es), un SaaS con Next.js, React, TypeScript, FastAPI y PostgreSQL; construí KRIT0S con Laravel 12 y Vue 3, con 60 tests y CI; y de 2022 a 2024 desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil.\n\nCon honestidad: no he trabajado con Java ni .NET, que son habituales en proyectos para la Administración, ni he hecho apps móviles nativas; mi experiencia está en PHP, Python y JavaScript. Tengo piso en Santiago, así que puedo trabajar en vuestra oficina de Fontiñas, y disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "netex",
+  "empresa": "Netex Knowledge Factory",
+  "puesto": "Developer (PHP / React) – perfil genérico de su web",
+  "to": "people@netexlearning.com",
+  "url": "https://www.netexlearning.com/trabaja-con-nosotros/",
+  "mod": "Oleiros; remoto la mayor parte del tiempo",
+  "riesgo": "Medio: Java y Angular no usados; inglés B1",
+  "cuerpo": "Hola, equipo de Netex:\n\nOs escribo por el perfil de Developer de vuestra página «Trabaja con nosotros». De las tecnologías que nombráis, las mías son PHP y React: desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil de 2022 a 2024; construí KRIT0S con Laravel 12, PostgreSQL, Redis, 60 tests y CI; y mantengo en producción KAIR0S (kair0s.es), un SaaS hecho con React 19, Next.js y TypeScript sobre FastAPI. También me interesa el perfil de Systems Administrator junior: soy técnico en Sistemas Microinformáticos y Redes y trabajo a diario con Linux y Docker.\n\nMe atrae Netex por ser producto de e-learning hecho en Galicia, con más de 250 profesionales y premios Brandon Hall en 2025, y por vuestro modelo de trabajo, en casa la mayor parte del tiempo.\n\nCon honestidad: no he trabajado con Java ni con Angular, y mi inglés es B1. Vivo en Baio (A Coruña), puedo ir a Oleiros cuando haga falta y tengo disponibilidad inmediata. Adjunto mi CV."
+ },
+ {
+  "k": "trabe",
+  "empresa": "Trabe Soluciones",
+  "puesto": "Candidatura espontánea – Desarrollador React / TypeScript",
+  "to": "contact@trabe.io",
+  "url": "https://trabe.io/",
+  "mod": "A Coruña (no indica); se pregunta por remoto",
+  "riesgo": "Medio: sin vacante; Rails, Java y Angular no usados; remoto sin confirmar",
+  "cuerpo": "Hola, equipo de Trabe:\n\nOs envío mi CV, como invitáis a hacer en vuestra web, con una candidatura espontánea como desarrollador. De vuestro stack comparto la parte de JavaScript, TypeScript y React: mantengo en producción KAIR0S (kair0s.es), un SaaS multi-club de fútbol hecho con React 19, Next.js 16 y TypeScript sobre FastAPI y PostgreSQL, y mi portfolio está hecho con React, Vite y Vitest. En backend vengo de PHP y Python: desarrollé aplicaciones web con PHP y JavaScript en Servicio Móvil de 2022 a 2024 y construí KRIT0S con Laravel 12, 60 tests y CI.\n\nMe atrae que llevéis más de veinte años haciendo desarrollo web desde A Coruña con un equipo pequeño y muy técnico.\n\nCon honestidad: no he trabajado con Ruby on Rails, Java ni Angular. Vivo en Baio (A Coruña) y busco trabajar en remoto, con visitas a la oficina cuando haga falta; os lo pregunto por si encaja. Disponibilidad inmediata. Adjunto mi CV."
+ }
+]
